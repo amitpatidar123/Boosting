@@ -1,0 +1,2001 @@
+Customer_ID,Age,Gender,Region,Tenure_Months,Monthly_Bill,Internet_Usage_GB,Support_Tickets,Contract_Type,Payment_Method,Streaming_Subscription,Late_Payments,Churn
+10001,56,Male,North,29,836,241,6,Yearly,Credit Card,No,0,No
+10002,69,Female,North,50,506,326,2,Yearly,Debit Card,No,1,No
+10003,46,Female,West,13,1490,262,3,Yearly,Debit Card,No,2,Yes
+10004,32,Male,West,1,1670,403,9,Yearly,UPI,No,4,Yes
+10005,60,Female,North,34,1664,411,6,Monthly,UPI,Yes,3,No
+10006,25,Female,East,48,1094,417,7,Yearly,Credit Card,Yes,2,Yes
+10007,38,Female,West,48,851,341,1,Yearly,UPI,Yes,1,Yes
+10008,56,Male,North,49,1040,484,8,Yearly,Debit Card,No,0,No
+10009,36,Female,North,64,1225,139,6,Yearly,Debit Card,No,3,No
+10010,40,Female,North,61,719,226,7,Monthly,Credit Card,Yes,4,No
+10011,28,Male,North,29,1985,160,5,Yearly,Credit Card,Yes,5,No
+10012,28,Male,North,39,1874,146,5,Monthly,Debit Card,Yes,5,Yes
+10013,41,Female,North,26,835,432,8,Monthly,UPI,No,2,No
+10014,53,Female,West,17,1532,162,3,Yearly,UPI,Yes,4,Yes
+10015,57,Male,East,71,939,469,4,Yearly,Credit Card,Yes,1,No
+10016,41,Male,North,13,1745,420,8,Monthly,Credit Card,Yes,4,No
+10017,20,Female,South,69,668,498,0,Monthly,Debit Card,No,0,No
+10018,39,Female,West,26,411,330,3,Yearly,Debit Card,Yes,2,No
+10019,19,Female,West,49,1335,375,6,Monthly,Credit Card,Yes,2,No
+10020,41,Female,North,67,1231,348,8,Yearly,Debit Card,No,0,Yes
+10021,61,Male,West,7,1003,266,9,Yearly,Credit Card,No,4,No
+10022,47,Female,North,58,676,287,5,Monthly,Credit Card,No,0,No
+10023,55,Female,East,49,1073,342,7,Yearly,UPI,No,3,No
+10024,19,Male,East,53,659,348,8,Yearly,Credit Card,No,0,No
+10025,38,Female,West,65,452,233,9,Yearly,Debit Card,Yes,4,No
+10026,50,Male,West,62,1749,380,3,Monthly,UPI,Yes,0,No
+10027,29,Female,South,17,951,284,0,Monthly,UPI,No,1,Yes
+10028,39,Female,West,43,1661,362,7,Monthly,Debit Card,No,5,No
+10029,61,Male,South,25,1977,294,1,Yearly,Debit Card,No,0,Yes
+10030,42,Male,East,3,1180,172,0,Monthly,Debit Card,No,5,No
+10031,66,Female,East,29,1053,51,6,Monthly,Credit Card,Yes,0,No
+10032,44,Female,North,32,1884,467,9,Monthly,UPI,Yes,4,No
+10033,59,Female,East,26,435,207,8,Yearly,Credit Card,No,3,No
+10034,45,Male,South,16,1529,218,8,Yearly,Credit Card,No,3,Yes
+10035,33,Female,West,25,677,250,2,Monthly,Credit Card,No,5,No
+10036,32,Male,North,54,878,28,5,Monthly,Credit Card,No,4,No
+10037,64,Male,South,28,1243,325,6,Monthly,UPI,Yes,4,No
+10038,68,Female,West,56,415,278,9,Yearly,UPI,No,4,Yes
+10039,61,Male,North,65,1054,48,8,Monthly,Credit Card,No,1,No
+10040,69,Female,East,41,334,336,1,Yearly,Debit Card,Yes,2,No
+10041,20,Female,South,51,1104,317,7,Yearly,UPI,No,0,Yes
+10042,54,Female,West,71,1352,367,6,Yearly,Credit Card,Yes,4,No
+10043,68,Female,North,29,609,160,3,Monthly,Debit Card,No,4,Yes
+10044,24,Female,North,19,1645,492,1,Monthly,Debit Card,No,4,No
+10045,38,Male,East,66,1517,384,7,Yearly,Credit Card,Yes,3,Yes
+10046,26,Male,West,41,1469,203,4,Yearly,UPI,No,4,No
+10047,56,Female,East,45,1924,411,5,Yearly,Debit Card,Yes,0,No
+10048,35,Female,East,15,1779,473,6,Yearly,UPI,Yes,4,No
+10049,21,Male,West,3,285,166,9,Monthly,UPI,Yes,0,No
+10050,42,Male,West,11,755,399,0,Monthly,Debit Card,No,1,No
+10051,31,Male,West,53,1598,474,7,Yearly,Credit Card,No,2,Yes
+10052,67,Male,South,46,1669,238,3,Yearly,Debit Card,Yes,3,No
+10053,26,Female,West,30,577,167,8,Yearly,Debit Card,No,0,No
+10054,43,Female,North,57,1613,120,0,Monthly,UPI,No,5,No
+10055,19,Male,East,18,1880,97,1,Yearly,Credit Card,No,1,Yes
+10056,37,Female,South,51,1274,46,5,Monthly,UPI,Yes,2,Yes
+10057,45,Male,West,48,441,288,9,Yearly,Debit Card,Yes,2,No
+10058,64,Female,South,66,1517,383,0,Monthly,Credit Card,No,2,No
+10059,24,Male,West,8,1119,214,3,Monthly,Credit Card,Yes,0,No
+10060,61,Female,South,22,1786,210,7,Yearly,Credit Card,No,1,No
+10061,25,Male,East,6,465,470,9,Monthly,Credit Card,No,4,No
+10062,64,Male,East,57,1343,224,4,Monthly,Credit Card,No,5,No
+10063,52,Female,North,36,911,284,8,Monthly,Debit Card,Yes,1,No
+10064,31,Male,North,57,1471,140,5,Monthly,Debit Card,Yes,1,No
+10065,34,Female,West,49,269,110,0,Yearly,Debit Card,No,1,Yes
+10066,53,Female,East,45,256,122,5,Yearly,UPI,Yes,0,Yes
+10067,67,Male,South,66,1605,241,5,Yearly,Credit Card,No,5,Yes
+10068,57,Female,South,45,238,313,5,Yearly,Credit Card,Yes,0,No
+10069,21,Female,South,20,1000,460,7,Yearly,Debit Card,Yes,5,Yes
+10070,19,Female,North,64,1666,392,5,Monthly,Credit Card,Yes,5,Yes
+10071,23,Female,South,67,1241,479,4,Monthly,UPI,No,0,No
+10072,59,Female,North,3,931,104,1,Monthly,Credit Card,No,5,Yes
+10073,21,Male,North,54,1024,265,3,Monthly,Credit Card,No,1,Yes
+10074,46,Female,West,64,955,485,9,Yearly,UPI,Yes,0,Yes
+10075,35,Female,South,40,551,309,4,Yearly,Debit Card,No,5,Yes
+10076,43,Female,South,59,1521,358,9,Monthly,Debit Card,No,2,No
+10077,61,Female,East,55,482,290,3,Yearly,Credit Card,No,0,No
+10078,51,Female,West,62,1809,332,1,Monthly,UPI,No,3,No
+10079,27,Male,East,4,309,107,6,Monthly,Debit Card,Yes,0,No
+10080,53,Female,West,60,1216,67,9,Yearly,Debit Card,Yes,0,No
+10081,31,Male,South,30,1403,179,9,Yearly,Debit Card,No,0,No
+10082,48,Male,North,2,743,286,1,Yearly,Credit Card,Yes,5,Yes
+10083,65,Male,North,62,1969,445,0,Yearly,UPI,Yes,0,Yes
+10084,32,Male,North,49,224,297,4,Yearly,Credit Card,Yes,3,No
+10085,25,Female,North,9,1042,230,0,Yearly,Debit Card,Yes,4,Yes
+10086,31,Male,North,31,990,11,0,Yearly,UPI,Yes,0,Yes
+10087,40,Male,East,61,937,131,0,Monthly,Credit Card,No,2,No
+10088,57,Female,West,48,256,428,5,Yearly,Debit Card,Yes,3,No
+10089,38,Female,South,25,379,96,8,Monthly,Debit Card,No,4,Yes
+10090,33,Female,East,36,431,427,9,Monthly,Credit Card,No,5,Yes
+10091,62,Male,West,8,542,194,0,Yearly,Debit Card,No,0,No
+10092,35,Female,North,58,676,363,4,Monthly,Debit Card,Yes,4,No
+10093,64,Female,West,45,775,480,8,Yearly,UPI,Yes,2,Yes
+10094,41,Male,West,62,654,466,8,Monthly,Debit Card,Yes,3,No
+10095,43,Female,North,39,1455,57,0,Monthly,Credit Card,Yes,3,No
+10096,42,Female,North,58,488,246,7,Monthly,UPI,No,5,No
+10097,62,Female,North,64,1436,490,0,Yearly,Credit Card,No,5,No
+10098,58,Female,South,44,457,136,7,Monthly,Debit Card,No,5,Yes
+10099,46,Male,North,29,729,494,0,Monthly,UPI,Yes,4,No
+10100,32,Female,South,59,886,470,4,Monthly,UPI,No,0,No
+10101,62,Female,North,71,1128,368,7,Yearly,UPI,No,1,Yes
+10102,18,Male,South,9,428,116,5,Monthly,UPI,No,3,No
+10103,42,Female,West,6,1449,413,8,Yearly,Credit Card,Yes,1,Yes
+10104,24,Male,East,29,795,11,0,Monthly,Debit Card,No,3,Yes
+10105,26,Female,West,58,634,234,8,Monthly,Debit Card,No,5,No
+10106,41,Male,West,17,1081,160,0,Monthly,UPI,Yes,0,Yes
+10107,18,Male,North,16,1220,201,9,Yearly,Debit Card,No,0,No
+10108,61,Male,South,3,1981,327,9,Monthly,Credit Card,Yes,3,No
+10109,25,Male,East,21,601,368,2,Monthly,Debit Card,No,4,No
+10110,41,Female,North,64,821,227,0,Monthly,Credit Card,Yes,5,No
+10111,28,Male,North,36,1989,371,2,Monthly,Credit Card,Yes,0,No
+10112,68,Female,North,62,287,494,1,Yearly,Debit Card,Yes,0,Yes
+10113,34,Male,West,42,783,254,1,Monthly,Credit Card,No,2,No
+10114,25,Male,South,42,1765,408,8,Monthly,Credit Card,No,0,No
+10115,52,Male,South,61,1907,87,7,Monthly,Credit Card,Yes,2,Yes
+10116,52,Female,East,13,508,244,0,Monthly,Credit Card,Yes,0,Yes
+10117,50,Male,South,11,1105,384,3,Yearly,UPI,Yes,0,Yes
+10118,22,Female,South,54,542,399,0,Monthly,Debit Card,Yes,4,No
+10119,59,Female,North,16,635,364,0,Monthly,UPI,Yes,4,No
+10120,56,Female,North,8,376,327,3,Yearly,Credit Card,Yes,5,No
+10121,58,Female,West,59,338,475,1,Monthly,Debit Card,Yes,0,No
+10122,45,Female,North,57,393,267,2,Monthly,Credit Card,Yes,5,No
+10123,24,Female,North,40,1409,411,8,Monthly,Debit Card,Yes,5,No
+10124,26,Female,North,59,1441,193,1,Yearly,UPI,Yes,5,No
+10125,25,Female,North,2,1387,459,3,Monthly,Debit Card,Yes,5,No
+10126,29,Female,West,10,1384,370,0,Yearly,Credit Card,Yes,3,No
+10127,51,Male,North,44,1142,294,1,Yearly,Debit Card,No,3,No
+10128,50,Male,East,11,724,366,4,Yearly,Debit Card,Yes,0,No
+10129,65,Male,East,2,1824,407,9,Yearly,UPI,No,3,No
+10130,40,Male,East,50,1265,62,0,Yearly,Credit Card,No,0,No
+10131,41,Male,East,12,1114,13,6,Yearly,Debit Card,No,4,No
+10132,54,Female,North,23,409,308,3,Yearly,UPI,Yes,1,No
+10133,52,Female,East,18,940,119,5,Monthly,Debit Card,No,2,No
+10134,61,Female,North,62,1061,214,7,Monthly,Credit Card,Yes,3,No
+10135,57,Female,West,62,1498,45,5,Yearly,Debit Card,No,3,No
+10136,39,Female,East,38,1153,308,1,Yearly,Debit Card,Yes,4,Yes
+10137,44,Female,South,67,1502,177,0,Yearly,Debit Card,Yes,3,Yes
+10138,52,Female,East,38,1474,238,7,Yearly,Debit Card,No,0,No
+10139,18,Male,East,67,1533,285,7,Yearly,Credit Card,No,0,No
+10140,52,Male,North,61,1943,376,8,Yearly,UPI,Yes,1,No
+10141,54,Male,East,1,1032,82,5,Monthly,UPI,No,1,No
+10142,64,Male,South,45,339,112,0,Monthly,Debit Card,Yes,1,No
+10143,31,Female,North,28,991,285,8,Yearly,Credit Card,Yes,0,Yes
+10144,20,Female,North,21,745,407,2,Yearly,Credit Card,Yes,5,Yes
+10145,18,Female,West,13,1216,43,5,Yearly,Credit Card,No,5,No
+10146,22,Male,West,27,1753,123,9,Monthly,Credit Card,Yes,1,Yes
+10147,43,Female,East,7,256,339,9,Yearly,Credit Card,Yes,1,No
+10148,31,Female,West,22,311,340,8,Monthly,Credit Card,Yes,0,No
+10149,56,Female,West,53,204,31,2,Monthly,Debit Card,Yes,4,No
+10150,44,Male,West,4,1633,108,4,Monthly,UPI,No,3,No
+10151,26,Female,North,23,1637,78,4,Yearly,UPI,No,2,No
+10152,32,Male,North,70,1405,195,9,Yearly,Debit Card,No,5,Yes
+10153,32,Male,North,33,1236,328,6,Monthly,UPI,No,5,No
+10154,43,Male,West,28,1562,151,3,Monthly,Credit Card,Yes,0,No
+10155,59,Male,North,8,1482,259,3,Monthly,Credit Card,Yes,0,Yes
+10156,30,Female,West,1,289,288,6,Monthly,UPI,Yes,2,Yes
+10157,68,Male,North,37,815,217,8,Yearly,Credit Card,Yes,2,Yes
+10158,49,Male,North,63,1090,127,3,Monthly,Credit Card,Yes,1,Yes
+10159,56,Female,South,22,897,499,3,Yearly,UPI,Yes,2,No
+10160,66,Female,East,70,1473,210,5,Monthly,Debit Card,No,3,No
+10161,69,Male,West,21,1478,421,5,Yearly,UPI,Yes,3,No
+10162,49,Female,South,35,1811,244,6,Monthly,UPI,Yes,5,No
+10163,21,Male,North,5,1097,398,0,Yearly,UPI,Yes,3,No
+10164,47,Male,West,60,1170,343,2,Yearly,UPI,No,3,No
+10165,54,Male,North,46,1331,290,8,Yearly,Debit Card,Yes,3,No
+10166,40,Male,East,50,867,26,5,Monthly,Debit Card,Yes,1,No
+10167,56,Female,South,48,793,263,5,Yearly,Credit Card,Yes,5,No
+10168,62,Male,East,6,788,361,4,Monthly,Credit Card,No,0,No
+10169,32,Female,South,56,684,109,2,Yearly,UPI,Yes,5,No
+10170,60,Female,North,59,1181,470,4,Yearly,Credit Card,Yes,5,Yes
+10171,46,Female,East,29,1171,463,0,Monthly,Debit Card,No,5,No
+10172,53,Female,East,71,1481,436,2,Yearly,Credit Card,Yes,2,No
+10173,30,Male,North,18,838,262,3,Yearly,Credit Card,No,0,Yes
+10174,49,Female,East,2,1196,208,4,Monthly,Credit Card,Yes,2,No
+10175,24,Male,West,8,481,314,9,Yearly,UPI,No,1,No
+10176,68,Female,South,54,1185,266,8,Yearly,Credit Card,Yes,1,Yes
+10177,39,Female,South,38,1311,111,3,Yearly,Debit Card,Yes,4,No
+10178,45,Male,South,48,1427,255,2,Yearly,Debit Card,No,4,Yes
+10179,19,Male,West,27,215,428,9,Monthly,Debit Card,Yes,1,No
+10180,59,Male,South,20,1374,496,0,Yearly,Debit Card,Yes,1,Yes
+10181,62,Female,North,12,1135,225,9,Yearly,Credit Card,No,2,No
+10182,23,Female,East,43,453,383,5,Yearly,UPI,Yes,1,Yes
+10183,45,Male,West,61,1411,226,6,Yearly,Debit Card,No,0,Yes
+10184,45,Male,South,31,528,262,9,Yearly,Debit Card,Yes,2,Yes
+10185,61,Male,North,61,743,205,7,Yearly,UPI,No,1,No
+10186,61,Male,East,67,982,371,0,Yearly,UPI,Yes,2,No
+10187,37,Female,East,35,1196,262,3,Yearly,Debit Card,Yes,2,No
+10188,47,Male,West,15,1620,353,4,Monthly,Debit Card,No,3,No
+10189,28,Male,West,16,1740,229,1,Monthly,UPI,Yes,4,No
+10190,45,Male,West,13,1682,206,0,Monthly,Debit Card,No,2,Yes
+10191,42,Male,North,35,1553,230,7,Monthly,Debit Card,No,5,No
+10192,56,Female,North,59,1044,240,5,Yearly,Credit Card,No,2,Yes
+10193,50,Male,West,21,1392,187,4,Yearly,UPI,Yes,5,No
+10194,18,Female,South,54,1916,204,8,Monthly,Credit Card,Yes,3,No
+10195,44,Male,East,30,565,361,1,Monthly,Credit Card,Yes,1,No
+10196,69,Male,East,48,1401,250,9,Monthly,UPI,No,2,Yes
+10197,30,Female,North,35,854,448,7,Yearly,Credit Card,No,3,No
+10198,58,Male,East,38,1585,357,9,Yearly,Debit Card,No,0,Yes
+10199,20,Female,South,31,959,115,8,Monthly,Credit Card,Yes,3,Yes
+10200,56,Female,East,24,838,10,0,Monthly,UPI,No,4,Yes
+10201,23,Male,North,49,1998,240,6,Monthly,Debit Card,Yes,4,No
+10202,25,Female,North,32,1263,131,7,Monthly,Debit Card,Yes,1,No
+10203,44,Female,South,55,1123,108,2,Monthly,Debit Card,Yes,5,No
+10204,26,Female,South,58,615,241,3,Yearly,Debit Card,Yes,1,Yes
+10205,54,Female,East,3,1578,407,2,Monthly,Credit Card,Yes,5,No
+10206,50,Female,East,69,454,484,6,Yearly,Credit Card,Yes,5,No
+10207,68,Female,North,10,1366,159,8,Monthly,Debit Card,Yes,5,Yes
+10208,59,Female,South,25,1975,261,2,Monthly,UPI,Yes,5,Yes
+10209,61,Female,South,68,1963,239,5,Yearly,Debit Card,No,4,No
+10210,41,Male,South,61,909,293,7,Monthly,Credit Card,Yes,4,No
+10211,32,Male,East,29,776,44,5,Yearly,Debit Card,Yes,2,No
+10212,49,Female,South,19,1099,292,1,Yearly,Credit Card,No,4,No
+10213,49,Male,North,43,210,201,6,Monthly,Debit Card,No,1,Yes
+10214,41,Female,North,66,1843,277,1,Monthly,UPI,No,4,Yes
+10215,58,Female,East,61,225,386,1,Yearly,Debit Card,No,1,No
+10216,69,Male,West,43,1156,268,1,Yearly,UPI,Yes,0,No
+10217,66,Female,East,25,620,61,0,Monthly,UPI,No,4,No
+10218,66,Female,West,20,1886,302,0,Yearly,Debit Card,No,1,No
+10219,69,Female,South,48,1444,102,6,Monthly,UPI,No,5,No
+10220,29,Female,East,24,695,141,4,Yearly,UPI,No,3,Yes
+10221,56,Male,North,11,1460,380,2,Monthly,Credit Card,Yes,5,No
+10222,19,Female,South,55,436,91,0,Yearly,Credit Card,No,2,No
+10223,20,Female,North,28,1208,423,9,Yearly,UPI,No,1,Yes
+10224,66,Female,South,69,418,246,5,Monthly,Debit Card,No,5,No
+10225,54,Male,East,63,1710,203,0,Yearly,UPI,No,4,Yes
+10226,66,Female,West,59,660,467,8,Yearly,Debit Card,Yes,4,Yes
+10227,34,Male,South,5,862,441,1,Yearly,Credit Card,No,0,No
+10228,66,Male,West,51,834,314,0,Yearly,Debit Card,No,3,No
+10229,19,Female,South,21,1367,88,6,Yearly,UPI,No,1,Yes
+10230,19,Female,North,12,1189,246,5,Yearly,UPI,Yes,5,No
+10231,45,Male,North,50,388,285,5,Yearly,UPI,No,3,No
+10232,40,Female,South,4,454,327,4,Monthly,UPI,No,0,No
+10233,54,Male,West,42,267,256,3,Yearly,UPI,Yes,2,No
+10234,49,Male,East,38,815,194,3,Yearly,Debit Card,No,3,Yes
+10235,50,Female,East,25,535,443,2,Monthly,UPI,Yes,0,Yes
+10236,18,Female,North,14,870,434,9,Yearly,Credit Card,Yes,1,Yes
+10237,36,Male,East,32,1020,156,7,Yearly,UPI,No,2,Yes
+10238,19,Male,North,11,1073,486,6,Monthly,Debit Card,No,4,Yes
+10239,61,Male,East,61,1632,306,8,Yearly,UPI,Yes,0,Yes
+10240,43,Male,South,18,499,282,0,Yearly,UPI,Yes,4,No
+10241,49,Female,North,27,1825,143,6,Monthly,Debit Card,No,2,No
+10242,23,Female,North,55,556,180,9,Monthly,UPI,Yes,0,No
+10243,49,Female,South,54,455,12,3,Yearly,Debit Card,Yes,0,Yes
+10244,21,Female,North,21,1207,299,6,Yearly,UPI,No,2,No
+10245,28,Female,East,44,552,239,0,Monthly,Credit Card,Yes,1,Yes
+10246,34,Male,East,5,1955,167,4,Yearly,UPI,Yes,0,No
+10247,55,Female,North,41,1744,53,2,Monthly,Debit Card,Yes,2,Yes
+10248,41,Female,East,59,723,306,4,Monthly,Credit Card,Yes,3,No
+10249,22,Female,West,54,1149,42,3,Monthly,Debit Card,Yes,4,No
+10250,69,Female,North,22,955,140,1,Yearly,UPI,Yes,0,No
+10251,51,Female,South,65,1917,314,3,Monthly,Credit Card,No,3,Yes
+10252,23,Male,West,64,483,425,2,Monthly,Debit Card,Yes,0,No
+10253,39,Male,North,71,1535,223,0,Monthly,Credit Card,No,1,No
+10254,28,Male,South,4,298,352,9,Yearly,Credit Card,No,2,Yes
+10255,65,Female,East,65,396,300,7,Yearly,Debit Card,No,0,No
+10256,33,Male,South,15,681,38,4,Yearly,Credit Card,No,2,No
+10257,50,Male,West,22,1077,356,3,Monthly,Debit Card,No,5,No
+10258,26,Female,East,47,1449,83,9,Yearly,Credit Card,No,0,No
+10259,23,Female,North,46,814,240,4,Yearly,Credit Card,No,1,No
+10260,33,Female,East,14,817,387,3,Monthly,Credit Card,No,1,No
+10261,46,Male,North,50,1588,277,2,Monthly,UPI,Yes,3,No
+10262,20,Male,North,20,567,165,4,Yearly,UPI,No,1,No
+10263,37,Female,South,50,769,179,3,Yearly,Debit Card,No,2,No
+10264,53,Female,South,33,789,370,0,Monthly,Credit Card,No,5,No
+10265,36,Male,South,59,1298,312,2,Yearly,Debit Card,Yes,1,No
+10266,43,Male,West,43,1265,378,9,Monthly,UPI,No,0,Yes
+10267,20,Female,West,12,621,468,9,Monthly,UPI,Yes,1,No
+10268,36,Female,South,40,1035,225,7,Yearly,UPI,No,5,Yes
+10269,37,Male,West,20,1404,13,6,Yearly,UPI,No,2,Yes
+10270,49,Female,East,38,744,293,1,Yearly,Debit Card,Yes,0,Yes
+10271,24,Male,East,3,270,448,0,Yearly,Credit Card,No,3,No
+10272,69,Male,West,28,1791,117,2,Monthly,Debit Card,Yes,3,Yes
+10273,58,Male,West,56,1328,481,4,Yearly,Credit Card,Yes,3,No
+10274,50,Male,East,13,1423,209,9,Yearly,UPI,No,0,No
+10275,57,Female,North,66,1324,409,0,Yearly,Credit Card,No,3,Yes
+10276,56,Female,East,37,967,190,2,Monthly,UPI,Yes,1,Yes
+10277,35,Male,East,49,506,345,2,Yearly,Debit Card,Yes,0,No
+10278,57,Male,West,66,1809,201,4,Yearly,Credit Card,No,0,No
+10279,18,Male,East,36,1906,270,2,Monthly,Debit Card,No,0,No
+10280,28,Male,West,54,576,266,8,Monthly,UPI,No,4,No
+10281,45,Male,West,26,854,252,0,Monthly,Debit Card,Yes,2,No
+10282,42,Female,South,40,877,119,3,Monthly,UPI,No,4,No
+10283,67,Female,East,43,598,125,9,Monthly,UPI,Yes,4,No
+10284,40,Female,North,22,1996,145,9,Yearly,UPI,No,4,No
+10285,48,Female,South,20,420,69,3,Monthly,Debit Card,Yes,2,No
+10286,47,Male,West,8,1818,280,0,Monthly,Debit Card,Yes,4,Yes
+10287,59,Male,West,29,381,317,1,Monthly,Credit Card,No,3,No
+10288,52,Male,North,40,506,243,0,Monthly,Credit Card,Yes,0,No
+10289,24,Male,West,30,721,306,5,Monthly,Debit Card,Yes,0,No
+10290,33,Male,East,55,1619,396,2,Monthly,Debit Card,Yes,1,Yes
+10291,43,Female,South,16,1213,14,6,Monthly,Debit Card,Yes,5,No
+10292,65,Male,West,46,203,461,4,Monthly,Debit Card,Yes,3,Yes
+10293,69,Female,West,62,1062,373,8,Yearly,UPI,No,2,Yes
+10294,66,Female,North,7,1047,237,6,Yearly,UPI,No,5,Yes
+10295,19,Female,East,45,1003,199,3,Yearly,UPI,Yes,0,No
+10296,18,Female,West,59,1504,399,4,Monthly,Debit Card,No,4,Yes
+10297,65,Male,North,56,414,16,4,Monthly,UPI,Yes,1,No
+10298,29,Female,West,48,1171,398,4,Monthly,UPI,Yes,1,Yes
+10299,22,Female,North,27,1833,413,9,Yearly,Credit Card,No,0,No
+10300,54,Female,North,53,1643,181,8,Monthly,Credit Card,Yes,3,Yes
+10301,49,Male,East,35,300,181,9,Monthly,UPI,Yes,5,Yes
+10302,26,Male,West,51,1162,221,2,Monthly,UPI,Yes,1,No
+10303,58,Male,East,37,1744,15,5,Yearly,UPI,No,0,No
+10304,52,Female,North,57,772,450,7,Yearly,Debit Card,No,3,Yes
+10305,36,Female,South,8,1532,122,8,Monthly,Credit Card,Yes,0,Yes
+10306,65,Male,West,20,857,168,6,Yearly,Credit Card,Yes,0,Yes
+10307,33,Female,South,53,1138,43,2,Monthly,Credit Card,Yes,3,No
+10308,20,Male,West,12,1733,57,0,Monthly,UPI,Yes,3,No
+10309,37,Male,East,49,1286,222,3,Yearly,Debit Card,Yes,3,No
+10310,41,Female,East,17,1856,210,5,Yearly,Credit Card,No,0,Yes
+10311,50,Female,East,64,425,491,2,Yearly,Credit Card,No,1,No
+10312,41,Female,East,42,304,316,0,Yearly,Debit Card,No,2,Yes
+10313,69,Female,East,29,971,364,5,Monthly,UPI,No,2,Yes
+10314,28,Male,South,19,1648,389,0,Monthly,UPI,Yes,0,No
+10315,66,Male,East,11,1478,60,8,Yearly,Credit Card,Yes,0,No
+10316,25,Male,North,50,628,122,0,Yearly,Credit Card,No,1,Yes
+10317,53,Male,North,71,633,392,5,Monthly,Debit Card,No,3,No
+10318,55,Male,South,58,1430,257,0,Monthly,Credit Card,Yes,0,No
+10319,57,Female,West,34,1251,290,6,Monthly,Debit Card,No,4,No
+10320,37,Male,North,20,881,272,2,Monthly,Credit Card,Yes,3,No
+10321,52,Male,West,50,1559,295,5,Yearly,Credit Card,Yes,0,No
+10322,65,Male,South,10,787,337,6,Yearly,Credit Card,Yes,4,No
+10323,42,Female,West,32,1851,184,0,Yearly,UPI,No,5,No
+10324,52,Female,West,52,1292,419,0,Monthly,Debit Card,No,1,No
+10325,42,Female,West,15,1065,362,4,Monthly,Debit Card,No,4,Yes
+10326,46,Female,West,3,945,239,5,Yearly,UPI,No,0,No
+10327,35,Male,South,37,1736,347,8,Yearly,UPI,No,2,Yes
+10328,63,Male,North,40,1390,200,0,Yearly,UPI,Yes,0,Yes
+10329,35,Female,East,40,1063,312,3,Monthly,Debit Card,No,2,No
+10330,19,Female,West,56,1953,84,9,Yearly,Credit Card,Yes,1,Yes
+10331,52,Male,North,23,567,139,7,Monthly,UPI,Yes,1,No
+10332,33,Male,North,11,450,26,9,Yearly,UPI,Yes,3,No
+10333,58,Female,South,64,1058,481,8,Yearly,UPI,No,3,No
+10334,53,Female,North,8,1055,335,2,Yearly,Credit Card,No,2,Yes
+10335,50,Female,South,56,1909,444,1,Monthly,Credit Card,No,2,Yes
+10336,21,Female,West,60,1393,229,3,Monthly,UPI,No,1,No
+10337,50,Male,West,10,1981,62,1,Monthly,Credit Card,No,4,No
+10338,31,Male,East,39,1313,97,0,Monthly,UPI,No,2,Yes
+10339,38,Male,East,28,760,196,2,Monthly,Credit Card,No,2,Yes
+10340,65,Female,East,49,1669,107,6,Monthly,Debit Card,No,4,No
+10341,37,Female,North,36,493,400,0,Yearly,Debit Card,Yes,3,Yes
+10342,25,Male,West,13,1118,11,1,Monthly,Credit Card,No,3,No
+10343,24,Male,South,36,1373,132,0,Yearly,Debit Card,Yes,2,No
+10344,20,Male,East,26,1355,59,7,Monthly,Debit Card,Yes,3,No
+10345,34,Male,South,4,632,235,4,Yearly,Debit Card,Yes,3,No
+10346,50,Female,South,64,258,366,7,Yearly,UPI,Yes,5,Yes
+10347,65,Male,East,38,1168,66,2,Monthly,Credit Card,No,3,No
+10348,29,Male,West,22,1035,244,6,Yearly,Credit Card,No,1,No
+10349,68,Male,East,2,398,94,7,Monthly,Credit Card,Yes,0,No
+10350,39,Male,South,31,414,236,5,Monthly,Debit Card,Yes,2,No
+10351,39,Male,East,11,1097,461,6,Monthly,UPI,Yes,2,No
+10352,63,Male,South,46,1784,237,1,Monthly,Credit Card,No,1,Yes
+10353,47,Male,South,62,671,358,7,Yearly,Debit Card,Yes,0,No
+10354,55,Female,East,69,1967,497,4,Monthly,UPI,Yes,0,No
+10355,55,Female,North,64,446,337,6,Yearly,UPI,No,1,No
+10356,62,Female,East,10,581,443,0,Yearly,Credit Card,Yes,4,No
+10357,68,Female,North,40,1190,379,4,Yearly,Credit Card,No,4,No
+10358,25,Male,South,24,1462,296,0,Monthly,Debit Card,No,0,No
+10359,44,Female,South,44,1126,349,7,Yearly,Credit Card,Yes,4,No
+10360,44,Female,North,60,1590,156,3,Monthly,Debit Card,Yes,4,Yes
+10361,51,Male,South,62,1391,432,3,Yearly,UPI,Yes,4,No
+10362,38,Male,North,17,759,149,1,Monthly,UPI,No,0,No
+10363,47,Female,North,65,1274,134,4,Monthly,UPI,No,4,No
+10364,50,Female,South,57,1833,145,0,Monthly,UPI,No,2,No
+10365,45,Male,West,55,1951,419,8,Monthly,Credit Card,Yes,5,No
+10366,64,Female,North,53,888,97,4,Yearly,Credit Card,Yes,0,No
+10367,50,Male,East,56,579,118,5,Yearly,Debit Card,Yes,1,No
+10368,22,Male,East,9,673,288,1,Monthly,Debit Card,Yes,4,Yes
+10369,65,Male,South,22,1303,448,9,Yearly,Debit Card,Yes,3,Yes
+10370,36,Male,West,13,896,415,9,Monthly,Debit Card,Yes,0,No
+10371,21,Female,South,48,1590,147,0,Monthly,Debit Card,No,1,No
+10372,52,Male,West,18,1684,227,3,Yearly,UPI,No,5,Yes
+10373,66,Male,North,40,1110,236,6,Monthly,UPI,No,2,Yes
+10374,34,Female,North,17,1762,467,5,Monthly,UPI,Yes,1,No
+10375,61,Male,North,15,1675,37,9,Monthly,Debit Card,No,4,No
+10376,45,Female,North,15,1687,280,0,Monthly,UPI,No,3,No
+10377,47,Female,East,63,1159,174,0,Monthly,UPI,No,4,Yes
+10378,46,Female,East,39,677,144,7,Yearly,UPI,Yes,1,No
+10379,63,Male,South,13,1203,361,3,Yearly,UPI,Yes,0,No
+10380,23,Female,West,32,1125,205,4,Yearly,Credit Card,No,3,No
+10381,52,Female,North,9,1643,27,6,Monthly,Debit Card,Yes,3,No
+10382,58,Male,North,40,906,460,7,Monthly,Debit Card,Yes,1,Yes
+10383,54,Female,West,20,1437,228,9,Monthly,Credit Card,Yes,5,No
+10384,41,Female,West,63,1592,372,6,Monthly,UPI,Yes,5,Yes
+10385,46,Female,South,44,1053,274,1,Monthly,UPI,No,4,Yes
+10386,66,Female,West,38,1337,351,3,Monthly,UPI,Yes,1,No
+10387,63,Female,North,60,1216,157,9,Yearly,Debit Card,No,3,No
+10388,48,Male,North,71,953,337,0,Monthly,Debit Card,No,1,No
+10389,52,Female,North,48,702,89,9,Yearly,Debit Card,Yes,3,No
+10390,50,Female,North,18,1859,113,8,Monthly,Debit Card,Yes,4,No
+10391,69,Male,North,16,1016,35,2,Yearly,Debit Card,Yes,0,No
+10392,38,Male,South,55,787,233,2,Monthly,Credit Card,No,0,Yes
+10393,49,Male,North,39,1534,244,9,Yearly,Debit Card,No,1,No
+10394,40,Female,South,68,1692,382,8,Yearly,UPI,No,3,Yes
+10395,50,Male,North,59,907,367,9,Monthly,Debit Card,No,0,No
+10396,20,Female,East,62,1267,314,2,Monthly,Credit Card,No,3,Yes
+10397,35,Female,East,13,1638,393,7,Yearly,UPI,No,4,No
+10398,42,Male,East,6,1921,145,1,Monthly,Credit Card,No,1,No
+10399,59,Male,East,60,1469,160,2,Monthly,UPI,Yes,3,No
+10400,48,Female,South,14,1307,303,1,Monthly,Debit Card,No,1,No
+10401,20,Male,South,54,406,349,0,Yearly,Credit Card,No,3,No
+10402,57,Female,West,4,350,375,1,Monthly,UPI,No,5,No
+10403,63,Male,North,39,867,103,7,Yearly,Debit Card,No,5,No
+10404,41,Male,East,25,727,51,8,Yearly,UPI,Yes,3,No
+10405,67,Male,South,32,364,491,1,Monthly,Credit Card,No,4,Yes
+10406,49,Female,North,59,1116,331,6,Yearly,Credit Card,No,1,Yes
+10407,64,Male,North,63,1368,426,4,Monthly,Credit Card,Yes,2,Yes
+10408,39,Female,South,38,1209,484,2,Monthly,Credit Card,Yes,3,Yes
+10409,40,Female,East,53,236,71,8,Yearly,Debit Card,No,3,No
+10410,19,Female,West,67,532,66,5,Yearly,UPI,No,5,Yes
+10411,44,Female,North,28,602,113,0,Yearly,Debit Card,No,0,Yes
+10412,59,Male,West,3,613,171,4,Yearly,Credit Card,No,5,Yes
+10413,19,Female,East,22,244,41,6,Yearly,UPI,No,1,No
+10414,43,Female,East,38,1625,123,3,Monthly,Credit Card,No,5,No
+10415,34,Male,West,62,405,90,7,Yearly,Debit Card,Yes,2,No
+10416,57,Female,East,57,261,386,9,Monthly,Debit Card,Yes,4,No
+10417,50,Male,North,6,619,396,4,Monthly,Debit Card,No,2,Yes
+10418,26,Female,West,32,1067,469,8,Yearly,UPI,No,4,No
+10419,60,Male,East,10,1691,56,8,Yearly,UPI,No,2,No
+10420,65,Female,West,3,1019,95,8,Yearly,Credit Card,Yes,5,Yes
+10421,56,Male,North,59,218,293,0,Yearly,UPI,No,2,No
+10422,46,Female,East,49,564,498,1,Yearly,UPI,Yes,5,No
+10423,59,Female,North,59,1523,341,2,Monthly,Debit Card,Yes,5,No
+10424,43,Male,East,31,1230,302,3,Monthly,Credit Card,No,1,No
+10425,52,Male,South,69,1984,208,9,Monthly,Debit Card,Yes,5,Yes
+10426,67,Male,East,62,627,372,8,Yearly,Credit Card,No,0,Yes
+10427,42,Male,West,52,1340,242,9,Yearly,Credit Card,Yes,2,Yes
+10428,41,Female,East,41,779,386,5,Monthly,UPI,No,3,Yes
+10429,30,Female,North,31,1730,159,0,Yearly,Debit Card,No,3,Yes
+10430,24,Male,North,22,745,244,8,Yearly,UPI,Yes,3,No
+10431,53,Female,East,4,1929,140,5,Yearly,UPI,Yes,0,Yes
+10432,62,Male,West,13,524,411,3,Monthly,UPI,Yes,5,No
+10433,37,Male,South,45,254,366,3,Yearly,Credit Card,No,2,No
+10434,18,Female,West,42,977,385,2,Monthly,Debit Card,Yes,4,No
+10435,25,Female,South,49,1191,373,6,Yearly,Debit Card,Yes,4,No
+10436,63,Female,North,20,241,68,2,Yearly,UPI,No,1,No
+10437,33,Female,West,54,1520,127,1,Monthly,Credit Card,No,0,No
+10438,31,Female,South,36,430,258,9,Yearly,Debit Card,Yes,2,No
+10439,29,Female,East,1,652,481,7,Yearly,Debit Card,Yes,5,No
+10440,68,Female,North,15,593,118,3,Yearly,UPI,Yes,3,No
+10441,40,Male,East,17,1745,24,7,Monthly,Credit Card,No,0,Yes
+10442,32,Male,North,24,1581,20,0,Yearly,UPI,No,0,No
+10443,45,Male,West,58,1667,149,4,Yearly,Debit Card,Yes,2,No
+10444,51,Male,West,23,1351,212,8,Yearly,Credit Card,No,5,No
+10445,19,Male,North,46,890,23,0,Yearly,UPI,Yes,1,Yes
+10446,49,Female,North,8,1628,380,3,Yearly,Debit Card,Yes,5,No
+10447,40,Male,North,59,591,396,5,Monthly,UPI,No,1,No
+10448,39,Male,West,59,1416,170,9,Monthly,UPI,Yes,1,Yes
+10449,68,Male,South,13,803,42,7,Yearly,UPI,Yes,3,No
+10450,42,Male,East,39,1080,185,2,Yearly,Credit Card,No,3,No
+10451,39,Male,East,28,1966,353,4,Monthly,Debit Card,Yes,2,No
+10452,39,Male,West,61,1301,109,6,Yearly,Debit Card,Yes,5,No
+10453,66,Male,East,16,284,104,0,Yearly,Debit Card,No,1,No
+10454,69,Female,North,2,1253,94,6,Yearly,Debit Card,Yes,2,No
+10455,59,Female,South,17,1948,419,7,Yearly,Credit Card,Yes,1,Yes
+10456,23,Male,East,30,248,304,7,Yearly,UPI,No,0,No
+10457,32,Female,South,13,1368,448,8,Yearly,Debit Card,No,4,No
+10458,60,Female,North,13,268,336,5,Yearly,Credit Card,No,4,No
+10459,54,Female,East,43,1281,405,5,Yearly,UPI,Yes,1,No
+10460,50,Female,West,21,896,83,1,Monthly,Credit Card,No,2,Yes
+10461,25,Male,South,55,1797,77,2,Monthly,Credit Card,Yes,3,No
+10462,61,Female,North,40,678,427,3,Yearly,Debit Card,No,5,No
+10463,61,Female,South,15,1019,430,3,Yearly,Debit Card,Yes,1,Yes
+10464,22,Female,East,52,1668,180,7,Yearly,UPI,Yes,1,Yes
+10465,56,Male,East,53,1519,400,0,Yearly,UPI,No,5,Yes
+10466,21,Male,West,52,1901,100,9,Monthly,Debit Card,Yes,3,No
+10467,23,Male,North,30,1394,349,3,Monthly,Credit Card,Yes,1,Yes
+10468,62,Male,North,33,1798,107,3,Monthly,Debit Card,No,0,Yes
+10469,49,Male,West,57,346,406,0,Monthly,UPI,Yes,3,No
+10470,69,Male,West,52,1707,467,2,Yearly,Credit Card,Yes,0,No
+10471,47,Male,North,9,1529,228,4,Yearly,Credit Card,Yes,4,Yes
+10472,64,Female,South,54,1896,10,5,Yearly,Credit Card,No,5,Yes
+10473,52,Female,South,1,1876,126,8,Monthly,Debit Card,No,3,Yes
+10474,57,Female,West,44,1215,240,8,Yearly,Debit Card,No,3,Yes
+10475,69,Male,South,9,808,431,8,Yearly,UPI,No,2,Yes
+10476,33,Male,North,32,645,120,0,Monthly,Credit Card,No,2,No
+10477,30,Male,East,15,420,167,8,Monthly,Credit Card,No,5,Yes
+10478,67,Male,East,12,1778,230,7,Monthly,Debit Card,No,3,No
+10479,59,Male,South,57,1601,234,1,Monthly,UPI,No,4,No
+10480,47,Female,West,8,1843,186,0,Monthly,UPI,Yes,1,No
+10481,36,Female,West,27,1489,253,0,Yearly,Credit Card,Yes,5,No
+10482,34,Male,West,62,294,322,5,Yearly,Debit Card,Yes,5,No
+10483,36,Male,West,12,461,457,8,Monthly,Credit Card,Yes,2,No
+10484,45,Male,West,65,1096,214,6,Yearly,Debit Card,No,4,No
+10485,43,Male,South,42,1294,148,4,Yearly,UPI,Yes,5,Yes
+10486,54,Female,East,62,418,396,1,Yearly,Credit Card,Yes,4,Yes
+10487,43,Male,East,11,1756,349,0,Yearly,Credit Card,Yes,5,No
+10488,40,Male,South,43,291,100,1,Monthly,Credit Card,Yes,2,No
+10489,26,Male,West,17,326,386,0,Yearly,UPI,Yes,1,No
+10490,29,Male,South,32,279,350,2,Yearly,Credit Card,No,2,No
+10491,18,Female,East,40,1461,248,5,Yearly,UPI,No,5,No
+10492,18,Male,North,23,1182,90,7,Monthly,Debit Card,Yes,4,No
+10493,64,Male,South,56,1595,419,2,Yearly,UPI,Yes,0,No
+10494,51,Female,West,6,1115,495,9,Monthly,Debit Card,Yes,2,No
+10495,49,Female,East,50,685,398,8,Monthly,UPI,Yes,4,No
+10496,65,Female,East,37,893,188,9,Monthly,UPI,No,2,No
+10497,42,Male,East,64,224,125,4,Monthly,Credit Card,Yes,5,Yes
+10498,57,Male,East,54,355,336,6,Yearly,UPI,No,4,No
+10499,62,Female,West,49,1740,96,7,Monthly,Credit Card,Yes,1,Yes
+10500,18,Female,North,11,831,74,2,Monthly,Debit Card,No,4,Yes
+10501,33,Female,East,49,1753,408,1,Monthly,Debit Card,No,3,No
+10502,56,Female,South,21,1933,137,1,Monthly,Credit Card,No,0,Yes
+10503,22,Female,North,66,1280,283,4,Monthly,Debit Card,Yes,5,No
+10504,39,Female,East,63,1828,141,0,Yearly,UPI,Yes,4,Yes
+10505,46,Male,North,28,218,318,1,Monthly,Credit Card,No,5,No
+10506,20,Male,South,17,1607,191,8,Yearly,Credit Card,Yes,2,Yes
+10507,29,Male,East,6,1416,225,6,Yearly,Credit Card,Yes,2,No
+10508,43,Female,South,19,436,468,5,Monthly,Debit Card,No,4,Yes
+10509,33,Female,West,56,1610,442,8,Yearly,Debit Card,Yes,3,No
+10510,68,Female,East,28,1649,50,6,Yearly,UPI,No,4,No
+10511,54,Female,East,66,476,282,4,Yearly,UPI,Yes,1,No
+10512,39,Female,East,38,1450,196,8,Monthly,Credit Card,Yes,3,Yes
+10513,46,Female,East,37,944,12,5,Monthly,UPI,No,5,Yes
+10514,31,Male,West,68,751,383,5,Monthly,Debit Card,No,4,Yes
+10515,45,Male,East,49,1546,280,3,Monthly,UPI,No,5,No
+10516,22,Female,North,43,1376,183,0,Monthly,Debit Card,No,0,No
+10517,64,Male,East,36,838,338,4,Monthly,UPI,Yes,3,No
+10518,66,Female,West,58,436,43,8,Monthly,Debit Card,Yes,4,Yes
+10519,47,Male,East,13,1197,297,7,Yearly,Debit Card,Yes,0,No
+10520,63,Female,North,52,254,182,7,Yearly,UPI,No,4,No
+10521,69,Female,West,58,1659,166,4,Monthly,UPI,Yes,1,Yes
+10522,22,Male,West,32,883,335,8,Yearly,Debit Card,Yes,2,No
+10523,29,Male,North,60,308,378,2,Monthly,Credit Card,Yes,5,No
+10524,33,Female,North,58,1407,108,2,Monthly,UPI,No,4,Yes
+10525,43,Female,North,56,1591,165,0,Monthly,Debit Card,No,3,Yes
+10526,43,Male,North,28,1421,291,8,Yearly,UPI,Yes,4,Yes
+10527,65,Male,North,1,1594,127,5,Monthly,UPI,Yes,4,No
+10528,38,Female,West,42,572,58,1,Monthly,UPI,No,4,Yes
+10529,56,Male,West,48,1172,432,7,Monthly,UPI,No,4,Yes
+10530,53,Female,East,40,1720,38,8,Monthly,UPI,No,3,No
+10531,50,Female,East,63,1822,246,8,Yearly,Credit Card,No,3,Yes
+10532,47,Female,South,4,400,459,1,Monthly,Credit Card,Yes,4,Yes
+10533,54,Female,East,38,1048,382,1,Yearly,Credit Card,No,2,No
+10534,40,Male,East,27,708,117,6,Yearly,Debit Card,Yes,4,Yes
+10535,27,Male,North,9,1545,322,3,Monthly,Credit Card,No,5,No
+10536,22,Male,North,16,474,27,0,Monthly,Credit Card,Yes,5,No
+10537,53,Male,East,56,410,50,7,Yearly,Debit Card,Yes,3,No
+10538,51,Male,South,31,703,316,1,Yearly,Credit Card,No,5,No
+10539,69,Male,North,14,1341,139,2,Yearly,UPI,Yes,5,Yes
+10540,48,Male,East,25,902,122,4,Yearly,Credit Card,Yes,1,No
+10541,27,Female,East,34,1777,477,2,Monthly,Credit Card,Yes,4,No
+10542,36,Male,West,67,241,193,6,Yearly,Credit Card,No,4,No
+10543,49,Male,South,24,514,135,6,Yearly,UPI,No,4,No
+10544,18,Female,West,26,987,426,1,Yearly,UPI,No,4,No
+10545,22,Male,South,20,528,216,6,Yearly,UPI,Yes,0,No
+10546,62,Male,North,64,1240,422,5,Monthly,UPI,Yes,4,No
+10547,21,Female,South,10,482,117,9,Monthly,Debit Card,Yes,3,No
+10548,33,Male,East,67,1142,48,8,Monthly,UPI,Yes,3,No
+10549,41,Male,East,24,457,132,8,Yearly,UPI,No,0,No
+10550,33,Male,South,5,774,368,1,Yearly,UPI,Yes,4,No
+10551,19,Female,South,67,773,162,6,Monthly,UPI,Yes,2,No
+10552,66,Male,South,58,811,277,4,Monthly,Debit Card,Yes,4,No
+10553,45,Male,West,27,1242,319,5,Yearly,Credit Card,No,3,No
+10554,49,Female,South,15,1752,398,0,Monthly,Credit Card,Yes,1,Yes
+10555,44,Male,North,35,1036,359,6,Yearly,UPI,No,5,No
+10556,37,Female,West,53,622,344,5,Yearly,UPI,No,1,Yes
+10557,41,Female,West,44,1689,406,3,Yearly,UPI,Yes,2,No
+10558,29,Male,South,26,1596,49,0,Yearly,Credit Card,Yes,4,No
+10559,67,Female,North,47,957,112,8,Yearly,Credit Card,Yes,0,Yes
+10560,52,Female,West,34,962,223,3,Yearly,UPI,Yes,4,No
+10561,50,Male,East,50,1304,447,1,Monthly,Credit Card,No,2,No
+10562,50,Female,West,12,1774,322,7,Monthly,Debit Card,No,2,Yes
+10563,68,Female,South,4,1771,319,1,Monthly,UPI,No,5,No
+10564,60,Male,North,48,623,181,4,Yearly,UPI,No,2,No
+10565,54,Male,South,55,628,232,5,Monthly,Debit Card,No,1,Yes
+10566,29,Male,East,1,1611,195,7,Yearly,Debit Card,No,5,No
+10567,20,Female,East,66,1932,475,0,Yearly,Credit Card,No,4,No
+10568,18,Male,East,30,1893,164,0,Yearly,Debit Card,No,4,Yes
+10569,50,Female,South,3,403,398,3,Yearly,UPI,No,0,Yes
+10570,57,Female,West,21,395,271,4,Monthly,Credit Card,No,2,No
+10571,27,Female,South,49,927,362,8,Monthly,Debit Card,Yes,2,No
+10572,60,Female,North,62,484,330,6,Monthly,Credit Card,Yes,3,Yes
+10573,61,Female,West,38,395,383,6,Yearly,Credit Card,Yes,5,Yes
+10574,46,Female,East,15,506,493,7,Monthly,Credit Card,No,3,No
+10575,30,Female,South,52,1887,194,4,Monthly,Credit Card,Yes,5,No
+10576,29,Male,East,46,213,179,4,Monthly,Debit Card,No,1,No
+10577,48,Male,East,25,1369,294,0,Yearly,UPI,No,5,No
+10578,63,Female,North,21,1280,488,8,Monthly,UPI,Yes,4,No
+10579,19,Female,West,5,922,361,5,Yearly,Debit Card,No,0,No
+10580,68,Male,North,70,979,149,8,Monthly,UPI,Yes,5,No
+10581,67,Female,North,47,1433,236,2,Yearly,Credit Card,No,5,No
+10582,52,Male,North,68,728,364,4,Monthly,Credit Card,No,5,No
+10583,40,Male,East,18,997,442,1,Monthly,Credit Card,Yes,0,No
+10584,34,Male,North,21,543,208,9,Monthly,Debit Card,Yes,2,No
+10585,43,Female,North,23,1938,217,4,Yearly,Credit Card,Yes,0,No
+10586,25,Female,West,64,1834,44,7,Monthly,Credit Card,Yes,2,No
+10587,46,Male,West,67,1502,279,1,Monthly,Debit Card,Yes,4,Yes
+10588,43,Male,North,40,408,327,7,Yearly,Credit Card,Yes,0,No
+10589,27,Male,West,10,840,86,3,Yearly,Credit Card,No,2,No
+10590,43,Male,West,52,1558,185,9,Yearly,UPI,No,4,Yes
+10591,51,Male,North,61,1511,324,9,Yearly,Debit Card,No,4,No
+10592,68,Female,East,64,451,87,0,Monthly,Credit Card,No,2,Yes
+10593,58,Male,North,5,1488,307,4,Monthly,Credit Card,Yes,2,No
+10594,24,Female,West,53,470,266,0,Yearly,Credit Card,No,1,Yes
+10595,21,Male,East,55,1119,276,6,Monthly,Credit Card,No,4,No
+10596,67,Female,South,37,1923,204,7,Yearly,UPI,Yes,2,No
+10597,62,Female,East,56,618,244,2,Monthly,UPI,No,4,Yes
+10598,28,Female,West,59,1949,406,2,Yearly,UPI,Yes,0,No
+10599,46,Female,East,69,994,184,6,Monthly,UPI,Yes,3,Yes
+10600,53,Female,North,59,1434,436,3,Yearly,Debit Card,Yes,3,No
+10601,42,Female,South,2,1588,175,2,Yearly,Credit Card,No,5,No
+10602,38,Male,South,65,1299,299,7,Monthly,UPI,Yes,2,Yes
+10603,53,Female,South,60,1883,181,2,Monthly,Credit Card,No,2,No
+10604,27,Male,West,51,1544,373,6,Monthly,Debit Card,No,4,Yes
+10605,54,Female,West,30,924,400,1,Yearly,Credit Card,No,5,No
+10606,26,Female,South,11,632,241,0,Monthly,Credit Card,Yes,2,No
+10607,41,Male,East,39,308,142,5,Yearly,UPI,Yes,4,No
+10608,52,Female,South,63,840,331,7,Monthly,UPI,Yes,2,No
+10609,66,Male,East,64,1745,370,0,Monthly,Debit Card,No,4,No
+10610,52,Male,East,61,1270,315,9,Yearly,Credit Card,No,2,No
+10611,65,Male,West,54,578,133,8,Yearly,UPI,Yes,1,No
+10612,53,Male,East,58,1319,53,2,Monthly,UPI,No,4,Yes
+10613,35,Female,South,56,1157,168,2,Yearly,UPI,Yes,1,No
+10614,66,Female,West,34,302,281,3,Yearly,Debit Card,Yes,1,Yes
+10615,56,Male,North,31,1091,297,0,Monthly,Credit Card,No,1,Yes
+10616,49,Female,North,52,1053,120,8,Yearly,UPI,No,1,No
+10617,41,Female,West,1,1369,28,2,Monthly,Credit Card,Yes,0,No
+10618,40,Male,South,55,1250,315,9,Monthly,Debit Card,No,5,No
+10619,49,Female,North,22,1955,29,3,Yearly,Credit Card,Yes,3,No
+10620,54,Male,North,40,729,395,0,Monthly,UPI,Yes,0,No
+10621,29,Male,East,1,878,131,3,Yearly,Credit Card,No,2,No
+10622,66,Female,East,65,1188,238,0,Monthly,Credit Card,Yes,2,Yes
+10623,30,Female,South,63,1305,213,4,Yearly,Debit Card,No,5,No
+10624,40,Female,West,54,627,97,4,Yearly,Debit Card,Yes,3,No
+10625,42,Male,South,42,1807,98,6,Yearly,Credit Card,No,3,No
+10626,52,Male,West,21,1021,331,7,Yearly,Credit Card,No,3,No
+10627,58,Female,North,22,1702,229,3,Yearly,Credit Card,Yes,1,No
+10628,47,Female,East,38,1989,459,6,Monthly,Debit Card,No,0,No
+10629,34,Female,South,8,1385,382,3,Monthly,Debit Card,No,2,No
+10630,66,Female,South,62,1131,284,2,Yearly,Credit Card,Yes,0,No
+10631,37,Male,West,47,1625,15,5,Monthly,Debit Card,No,0,No
+10632,65,Female,West,17,1731,333,3,Yearly,UPI,Yes,0,Yes
+10633,42,Male,South,17,1261,16,2,Yearly,Debit Card,No,3,Yes
+10634,39,Male,West,13,710,39,8,Monthly,Debit Card,Yes,5,Yes
+10635,30,Female,South,17,592,451,4,Monthly,Debit Card,Yes,5,No
+10636,36,Female,South,38,912,456,6,Yearly,UPI,Yes,3,No
+10637,66,Female,South,45,693,232,5,Yearly,UPI,Yes,2,No
+10638,53,Male,North,6,1423,224,9,Yearly,UPI,No,2,Yes
+10639,29,Female,West,35,1478,445,4,Yearly,Credit Card,Yes,2,No
+10640,58,Female,East,14,1402,145,6,Yearly,Credit Card,No,5,No
+10641,36,Male,East,61,746,27,5,Yearly,UPI,Yes,5,No
+10642,29,Female,West,15,793,87,9,Monthly,Credit Card,No,0,No
+10643,26,Male,South,54,588,494,1,Yearly,Credit Card,Yes,3,No
+10644,24,Female,East,27,1621,233,2,Yearly,Credit Card,No,1,Yes
+10645,45,Male,East,13,1955,427,1,Monthly,UPI,No,0,Yes
+10646,31,Female,West,31,357,348,2,Yearly,Debit Card,Yes,4,Yes
+10647,48,Female,East,35,1227,84,0,Yearly,UPI,Yes,5,No
+10648,69,Male,South,60,366,357,7,Monthly,UPI,Yes,0,Yes
+10649,36,Male,West,6,1691,400,5,Yearly,Credit Card,No,3,No
+10650,64,Female,South,69,1159,294,1,Monthly,Credit Card,No,4,No
+10651,33,Male,East,58,608,459,7,Yearly,Debit Card,No,0,No
+10652,22,Male,East,49,1635,335,5,Monthly,Debit Card,No,3,No
+10653,52,Male,South,23,1427,163,6,Monthly,Debit Card,Yes,3,Yes
+10654,29,Male,North,34,393,481,0,Monthly,Debit Card,Yes,5,No
+10655,42,Female,East,26,434,132,6,Yearly,UPI,Yes,1,No
+10656,69,Female,North,47,917,194,2,Yearly,Debit Card,Yes,0,Yes
+10657,38,Male,East,5,1373,401,7,Monthly,UPI,No,3,No
+10658,53,Male,North,20,1382,35,5,Monthly,Credit Card,No,2,No
+10659,40,Male,North,6,1502,390,3,Yearly,Debit Card,Yes,3,No
+10660,33,Male,North,70,1015,363,7,Yearly,Credit Card,No,1,No
+10661,56,Female,South,59,603,19,8,Yearly,Credit Card,Yes,3,No
+10662,62,Female,North,64,1092,317,9,Yearly,UPI,No,5,No
+10663,59,Male,North,18,877,79,1,Yearly,Debit Card,No,0,Yes
+10664,56,Male,North,4,1534,38,5,Monthly,UPI,No,5,Yes
+10665,31,Male,East,17,267,363,4,Yearly,Credit Card,No,0,Yes
+10666,48,Female,North,14,1686,200,4,Monthly,Debit Card,No,4,No
+10667,22,Male,East,13,287,335,9,Yearly,Credit Card,No,0,No
+10668,52,Female,North,7,416,33,2,Monthly,Credit Card,Yes,4,No
+10669,40,Male,North,44,200,198,7,Monthly,Debit Card,No,5,No
+10670,46,Female,South,15,1358,20,7,Yearly,Debit Card,Yes,2,No
+10671,60,Male,East,19,1920,427,4,Monthly,Debit Card,Yes,1,No
+10672,28,Female,North,63,1574,81,7,Monthly,UPI,Yes,2,No
+10673,35,Male,East,35,339,297,9,Monthly,UPI,Yes,4,Yes
+10674,64,Male,East,35,817,85,7,Monthly,Credit Card,Yes,3,No
+10675,29,Male,West,19,332,409,2,Yearly,Debit Card,Yes,3,No
+10676,26,Female,South,20,1843,432,1,Monthly,Credit Card,No,2,Yes
+10677,27,Male,South,35,377,128,8,Yearly,Credit Card,No,3,No
+10678,61,Female,South,32,1009,23,1,Monthly,Credit Card,No,4,No
+10679,34,Female,West,48,1581,459,8,Yearly,Credit Card,Yes,5,Yes
+10680,55,Male,West,44,579,106,3,Yearly,Credit Card,Yes,1,Yes
+10681,24,Male,South,24,1107,396,1,Yearly,Debit Card,Yes,0,Yes
+10682,63,Male,West,61,857,81,9,Monthly,UPI,No,4,No
+10683,30,Female,West,17,649,233,0,Yearly,Debit Card,No,4,No
+10684,57,Male,West,71,785,454,3,Yearly,Debit Card,No,0,No
+10685,59,Female,South,50,662,301,8,Monthly,Debit Card,Yes,0,No
+10686,26,Female,South,65,1189,207,8,Yearly,UPI,Yes,1,No
+10687,67,Male,South,32,1331,476,3,Monthly,UPI,Yes,1,No
+10688,44,Male,West,36,321,458,8,Monthly,UPI,No,1,No
+10689,19,Male,South,13,216,65,5,Yearly,Debit Card,Yes,3,No
+10690,22,Male,West,70,1419,30,0,Monthly,UPI,Yes,4,No
+10691,46,Male,North,58,526,75,9,Monthly,Credit Card,Yes,5,No
+10692,54,Male,West,14,517,107,5,Monthly,UPI,Yes,0,No
+10693,55,Female,East,37,1008,471,8,Yearly,Debit Card,No,4,No
+10694,36,Female,South,68,1702,330,1,Monthly,Debit Card,No,4,Yes
+10695,25,Female,South,40,1475,367,5,Monthly,Credit Card,Yes,1,Yes
+10696,65,Male,East,59,702,161,1,Monthly,UPI,Yes,1,No
+10697,62,Female,West,16,318,367,3,Yearly,UPI,No,4,Yes
+10698,18,Female,North,62,1897,363,7,Monthly,Credit Card,No,1,No
+10699,39,Female,East,4,909,198,6,Yearly,Debit Card,Yes,3,No
+10700,69,Female,East,45,1721,279,8,Monthly,Debit Card,No,0,Yes
+10701,34,Female,West,28,1709,328,6,Yearly,UPI,No,4,Yes
+10702,24,Male,South,66,244,190,0,Yearly,UPI,Yes,0,Yes
+10703,42,Male,West,31,513,330,1,Yearly,UPI,No,3,Yes
+10704,62,Female,East,3,1402,117,5,Monthly,UPI,No,1,No
+10705,21,Female,East,8,617,317,6,Monthly,UPI,No,2,No
+10706,53,Female,South,24,755,169,2,Monthly,Debit Card,No,3,No
+10707,23,Male,South,15,1301,65,8,Yearly,Debit Card,Yes,2,No
+10708,48,Male,South,43,525,96,6,Monthly,Debit Card,No,0,No
+10709,36,Female,West,31,1913,290,5,Monthly,Debit Card,No,4,No
+10710,61,Male,South,45,1580,459,5,Yearly,Credit Card,Yes,1,No
+10711,56,Male,East,66,1639,461,0,Monthly,Debit Card,No,3,No
+10712,44,Female,East,8,714,157,4,Monthly,Credit Card,Yes,1,Yes
+10713,27,Male,North,71,413,229,9,Yearly,Debit Card,Yes,2,Yes
+10714,43,Male,West,57,273,131,2,Yearly,UPI,No,2,Yes
+10715,36,Female,North,30,1786,197,6,Monthly,UPI,No,5,Yes
+10716,56,Male,East,18,1802,119,9,Yearly,UPI,No,4,No
+10717,20,Male,North,69,708,266,2,Monthly,Credit Card,No,2,Yes
+10718,62,Female,East,39,531,22,4,Monthly,Debit Card,No,4,No
+10719,30,Male,North,60,1316,14,6,Monthly,Debit Card,Yes,5,No
+10720,67,Male,South,43,887,96,2,Monthly,Credit Card,No,3,No
+10721,45,Female,North,45,856,143,9,Monthly,Credit Card,Yes,5,No
+10722,37,Female,South,23,1742,485,1,Yearly,Credit Card,No,4,Yes
+10723,45,Female,South,69,1492,453,5,Yearly,Credit Card,Yes,2,No
+10724,25,Male,West,6,1599,337,7,Monthly,Credit Card,No,0,Yes
+10725,58,Female,South,56,1227,361,3,Yearly,UPI,No,4,No
+10726,56,Male,South,4,1361,344,8,Yearly,Debit Card,No,1,No
+10727,18,Female,North,23,1454,453,7,Monthly,Credit Card,No,0,No
+10728,20,Male,East,6,799,56,6,Yearly,UPI,No,4,No
+10729,30,Female,West,32,1752,199,6,Yearly,Credit Card,Yes,1,No
+10730,45,Female,South,18,1275,470,2,Monthly,UPI,No,5,Yes
+10731,66,Female,West,15,1869,493,5,Monthly,Credit Card,No,0,Yes
+10732,42,Female,North,40,1946,210,4,Monthly,Debit Card,No,4,No
+10733,50,Male,South,6,524,291,0,Monthly,Credit Card,Yes,3,No
+10734,55,Female,North,63,1191,479,2,Monthly,Credit Card,No,5,No
+10735,23,Female,West,67,1954,405,0,Monthly,Debit Card,Yes,1,Yes
+10736,61,Male,North,11,916,443,3,Monthly,Debit Card,No,3,No
+10737,62,Female,West,43,922,370,9,Yearly,Credit Card,Yes,2,No
+10738,49,Male,North,17,476,97,2,Monthly,Debit Card,No,5,No
+10739,62,Female,West,4,735,424,3,Yearly,Debit Card,No,5,No
+10740,64,Female,East,63,1709,489,8,Yearly,UPI,Yes,4,No
+10741,38,Female,North,68,1739,414,2,Monthly,Debit Card,No,4,Yes
+10742,33,Male,North,41,351,313,5,Yearly,Debit Card,Yes,1,No
+10743,38,Female,East,5,1154,149,5,Yearly,Credit Card,No,5,Yes
+10744,28,Female,East,32,1706,90,6,Yearly,Credit Card,No,4,Yes
+10745,54,Female,North,70,458,157,8,Monthly,UPI,Yes,2,No
+10746,53,Male,East,35,523,6,6,Yearly,Credit Card,No,4,No
+10747,52,Male,South,22,1216,346,0,Yearly,Debit Card,Yes,5,No
+10748,36,Female,West,65,1068,393,7,Monthly,Debit Card,Yes,0,No
+10749,37,Male,West,22,1391,264,4,Yearly,Debit Card,No,3,No
+10750,35,Female,West,11,887,168,8,Yearly,Credit Card,No,5,Yes
+10751,64,Female,South,3,509,10,9,Yearly,Debit Card,No,2,No
+10752,58,Female,East,9,1002,153,4,Yearly,Debit Card,Yes,5,Yes
+10753,66,Female,East,60,1702,209,4,Yearly,UPI,Yes,2,No
+10754,31,Female,North,14,1279,122,1,Monthly,UPI,No,5,No
+10755,32,Female,East,18,819,489,2,Yearly,UPI,Yes,3,No
+10756,48,Female,North,23,672,93,9,Monthly,Credit Card,Yes,3,No
+10757,18,Male,South,47,1519,158,8,Yearly,Debit Card,Yes,2,Yes
+10758,20,Male,West,69,660,443,6,Monthly,Debit Card,Yes,5,No
+10759,33,Male,West,47,1547,171,0,Monthly,Debit Card,No,3,Yes
+10760,40,Male,West,30,1013,472,2,Monthly,UPI,No,1,Yes
+10761,28,Male,East,25,1045,165,1,Yearly,Debit Card,No,5,Yes
+10762,29,Male,North,28,1364,274,0,Yearly,Debit Card,Yes,3,No
+10763,27,Male,North,25,866,60,8,Yearly,Debit Card,Yes,0,No
+10764,49,Female,South,58,461,232,7,Yearly,Debit Card,Yes,0,No
+10765,33,Female,East,41,1643,341,4,Yearly,Debit Card,Yes,1,No
+10766,25,Female,South,25,1967,153,1,Monthly,Credit Card,No,3,No
+10767,55,Female,North,48,1464,50,0,Monthly,Debit Card,Yes,0,No
+10768,29,Male,North,10,554,148,6,Monthly,Credit Card,Yes,5,No
+10769,41,Male,West,11,969,242,1,Yearly,Debit Card,No,4,No
+10770,45,Female,East,21,1984,276,0,Yearly,Credit Card,No,3,No
+10771,25,Female,North,45,1812,124,1,Monthly,Debit Card,No,1,Yes
+10772,45,Male,West,7,379,344,6,Yearly,Debit Card,Yes,3,No
+10773,53,Female,East,64,265,417,6,Yearly,Debit Card,Yes,2,No
+10774,43,Female,South,64,1019,224,9,Monthly,Debit Card,Yes,2,Yes
+10775,25,Female,East,2,1571,12,5,Monthly,UPI,Yes,0,No
+10776,67,Female,East,42,370,348,4,Yearly,Debit Card,Yes,2,Yes
+10777,45,Male,North,54,673,391,2,Yearly,Credit Card,Yes,1,Yes
+10778,45,Female,North,16,733,477,2,Monthly,UPI,No,0,Yes
+10779,54,Female,East,18,1590,279,8,Yearly,UPI,Yes,1,No
+10780,58,Male,North,59,1330,357,3,Monthly,Debit Card,No,5,No
+10781,53,Male,North,16,638,70,8,Monthly,Credit Card,No,1,No
+10782,44,Female,North,6,1034,83,3,Monthly,Credit Card,No,2,Yes
+10783,34,Male,West,57,426,90,1,Yearly,UPI,Yes,5,No
+10784,26,Female,West,47,1667,128,3,Monthly,Credit Card,Yes,2,No
+10785,50,Female,East,48,641,206,5,Monthly,Debit Card,No,1,Yes
+10786,37,Male,North,42,595,470,5,Yearly,Debit Card,Yes,2,No
+10787,30,Female,West,60,927,154,4,Monthly,Debit Card,Yes,2,Yes
+10788,45,Female,East,4,1804,50,0,Yearly,Debit Card,No,2,Yes
+10789,65,Female,North,2,283,117,2,Yearly,Debit Card,Yes,3,No
+10790,46,Female,South,59,1838,95,4,Yearly,UPI,Yes,5,No
+10791,30,Male,North,27,1774,145,5,Monthly,Debit Card,Yes,5,Yes
+10792,63,Male,North,27,1236,293,0,Monthly,Debit Card,Yes,5,Yes
+10793,52,Female,West,7,892,393,8,Yearly,UPI,No,1,Yes
+10794,23,Male,East,63,692,222,2,Yearly,UPI,No,4,Yes
+10795,35,Female,East,46,1491,81,9,Yearly,UPI,Yes,1,Yes
+10796,68,Female,West,63,1748,415,2,Monthly,Credit Card,Yes,5,No
+10797,22,Female,North,12,1343,381,1,Yearly,Credit Card,Yes,0,No
+10798,64,Female,South,13,1169,388,7,Yearly,Debit Card,No,2,No
+10799,42,Female,North,43,552,338,2,Yearly,Debit Card,Yes,2,No
+10800,19,Male,North,17,1280,156,5,Monthly,Debit Card,Yes,4,No
+10801,27,Female,South,63,239,327,1,Yearly,Credit Card,No,0,Yes
+10802,47,Male,West,36,1559,243,6,Monthly,Debit Card,Yes,3,Yes
+10803,67,Male,East,8,839,119,3,Monthly,Debit Card,No,1,No
+10804,62,Female,West,69,372,323,8,Yearly,Credit Card,Yes,3,Yes
+10805,22,Female,West,36,1770,373,9,Yearly,UPI,No,0,Yes
+10806,50,Female,North,28,458,98,8,Yearly,Credit Card,Yes,4,Yes
+10807,18,Female,East,47,716,487,6,Monthly,Debit Card,Yes,0,No
+10808,35,Female,East,30,929,52,7,Monthly,Credit Card,No,4,No
+10809,49,Male,West,23,722,195,2,Monthly,UPI,No,3,No
+10810,64,Female,South,16,1038,466,4,Yearly,UPI,No,3,No
+10811,66,Female,West,14,316,16,1,Monthly,UPI,No,0,No
+10812,28,Male,South,71,383,160,9,Yearly,UPI,No,0,No
+10813,38,Male,East,52,1339,176,6,Yearly,UPI,Yes,2,Yes
+10814,43,Female,West,37,361,481,7,Yearly,UPI,No,4,Yes
+10815,42,Male,North,29,1802,431,8,Monthly,Debit Card,No,2,Yes
+10816,39,Female,West,67,1935,405,6,Monthly,Debit Card,No,1,Yes
+10817,44,Male,East,15,742,300,9,Monthly,Credit Card,No,1,Yes
+10818,66,Male,North,47,1810,181,9,Yearly,Debit Card,Yes,0,Yes
+10819,30,Female,North,46,1460,345,7,Monthly,UPI,Yes,3,No
+10820,50,Male,South,52,1038,61,8,Monthly,Debit Card,Yes,1,No
+10821,51,Male,North,19,1289,347,5,Yearly,Credit Card,Yes,1,No
+10822,58,Male,North,21,1293,344,9,Yearly,UPI,Yes,2,No
+10823,52,Male,West,64,646,452,1,Monthly,Debit Card,No,2,No
+10824,18,Male,East,37,615,207,1,Yearly,Debit Card,Yes,1,No
+10825,38,Male,South,27,731,189,3,Monthly,Credit Card,Yes,0,No
+10826,65,Female,West,55,640,125,8,Yearly,UPI,No,2,Yes
+10827,23,Female,North,29,937,230,6,Yearly,Credit Card,No,1,Yes
+10828,45,Male,North,20,663,206,1,Monthly,UPI,Yes,3,No
+10829,34,Female,South,25,595,334,7,Yearly,UPI,Yes,2,No
+10830,22,Female,East,70,910,367,6,Yearly,Debit Card,No,1,Yes
+10831,48,Female,South,63,1774,384,8,Yearly,Credit Card,Yes,4,Yes
+10832,22,Male,West,36,1880,458,7,Monthly,Credit Card,No,2,No
+10833,55,Female,South,2,1780,360,2,Yearly,Credit Card,No,4,Yes
+10834,20,Male,North,22,594,220,0,Yearly,UPI,Yes,2,No
+10835,40,Female,West,16,525,464,1,Monthly,Credit Card,Yes,2,Yes
+10836,54,Male,North,18,1314,47,1,Monthly,UPI,Yes,5,No
+10837,54,Male,East,69,949,379,3,Yearly,Credit Card,No,5,Yes
+10838,27,Female,North,54,1293,27,5,Yearly,Credit Card,No,4,No
+10839,27,Female,North,30,1389,159,3,Yearly,Debit Card,Yes,0,Yes
+10840,36,Male,South,45,841,190,8,Monthly,Credit Card,Yes,1,No
+10841,34,Female,North,19,413,253,3,Yearly,Debit Card,Yes,0,No
+10842,38,Female,West,34,1824,241,5,Monthly,Debit Card,No,0,No
+10843,31,Female,West,13,1558,297,5,Monthly,UPI,No,5,No
+10844,26,Male,East,43,1987,138,9,Yearly,Credit Card,No,1,No
+10845,63,Male,West,62,568,325,9,Yearly,Credit Card,Yes,5,No
+10846,18,Female,South,22,1807,394,0,Monthly,Credit Card,No,5,No
+10847,68,Female,East,52,1900,438,7,Yearly,Debit Card,No,5,No
+10848,62,Female,West,52,248,26,2,Yearly,Credit Card,Yes,3,No
+10849,30,Male,South,36,1275,365,5,Monthly,UPI,No,0,Yes
+10850,21,Male,West,19,1512,92,2,Yearly,UPI,Yes,0,No
+10851,18,Female,West,38,1849,157,1,Monthly,Credit Card,No,0,No
+10852,66,Female,North,70,1462,129,4,Yearly,Debit Card,Yes,3,No
+10853,57,Female,West,57,332,83,0,Monthly,UPI,Yes,2,No
+10854,49,Female,West,20,1198,350,8,Monthly,UPI,No,4,No
+10855,51,Female,South,9,985,460,6,Yearly,Debit Card,Yes,4,No
+10856,45,Female,South,32,1389,55,2,Monthly,UPI,No,3,No
+10857,48,Male,North,4,1597,220,3,Monthly,Debit Card,Yes,0,No
+10858,25,Female,West,50,572,180,5,Yearly,UPI,Yes,4,No
+10859,56,Male,North,5,1701,362,2,Yearly,Debit Card,Yes,3,No
+10860,43,Female,West,20,1978,257,6,Yearly,UPI,No,5,No
+10861,51,Female,East,37,678,458,5,Monthly,Credit Card,Yes,1,No
+10862,20,Male,East,22,1031,250,8,Monthly,UPI,Yes,4,No
+10863,67,Male,North,58,849,231,4,Monthly,UPI,No,1,No
+10864,29,Male,North,68,1814,110,3,Yearly,Credit Card,Yes,0,Yes
+10865,18,Male,North,44,881,197,2,Monthly,Credit Card,Yes,4,No
+10866,61,Female,South,34,1858,320,9,Monthly,Credit Card,Yes,3,No
+10867,22,Male,South,42,887,306,0,Yearly,Credit Card,Yes,2,Yes
+10868,47,Female,South,9,1523,40,2,Monthly,Debit Card,No,4,Yes
+10869,47,Male,North,7,281,446,2,Yearly,Debit Card,Yes,4,No
+10870,34,Female,West,68,286,208,6,Yearly,UPI,Yes,4,No
+10871,65,Female,East,19,424,426,6,Yearly,UPI,No,4,No
+10872,64,Female,North,31,215,271,0,Monthly,UPI,Yes,3,No
+10873,40,Female,South,35,1021,272,2,Monthly,Debit Card,Yes,3,No
+10874,32,Female,South,57,1581,174,7,Monthly,UPI,No,2,No
+10875,54,Female,North,61,362,43,8,Yearly,UPI,No,3,Yes
+10876,38,Male,North,31,1833,459,6,Yearly,Debit Card,No,3,No
+10877,31,Female,South,53,1891,143,6,Yearly,UPI,No,0,Yes
+10878,19,Male,West,32,713,296,7,Monthly,Debit Card,Yes,0,No
+10879,28,Male,South,66,549,56,5,Monthly,Debit Card,No,1,No
+10880,68,Female,South,59,880,291,2,Monthly,Credit Card,Yes,2,No
+10881,56,Male,North,10,1687,293,0,Monthly,Credit Card,No,0,No
+10882,55,Female,West,2,1598,145,6,Monthly,Debit Card,Yes,2,Yes
+10883,51,Male,South,66,1315,150,0,Yearly,Debit Card,No,2,No
+10884,55,Female,South,60,380,429,0,Monthly,Credit Card,No,4,Yes
+10885,67,Male,East,17,942,318,8,Yearly,UPI,Yes,5,Yes
+10886,51,Female,North,16,1524,188,9,Yearly,UPI,No,5,No
+10887,35,Female,East,16,859,156,6,Monthly,UPI,No,5,Yes
+10888,47,Female,East,46,1412,205,3,Yearly,Debit Card,No,2,No
+10889,32,Female,South,39,1537,132,5,Monthly,Credit Card,Yes,4,No
+10890,44,Male,North,31,692,291,0,Monthly,UPI,No,1,Yes
+10891,68,Female,West,1,1122,315,6,Yearly,Credit Card,No,1,Yes
+10892,51,Male,South,11,327,257,5,Monthly,Credit Card,Yes,5,No
+10893,69,Male,West,4,1742,493,3,Monthly,Debit Card,Yes,1,No
+10894,55,Male,West,71,1649,270,6,Yearly,UPI,No,4,No
+10895,50,Female,North,26,1782,192,2,Yearly,Credit Card,Yes,5,No
+10896,41,Male,East,50,764,390,0,Yearly,Debit Card,Yes,4,No
+10897,32,Male,North,12,1410,234,3,Yearly,Debit Card,Yes,1,No
+10898,47,Male,West,65,749,275,2,Yearly,Debit Card,No,5,Yes
+10899,59,Female,South,47,652,263,0,Yearly,UPI,No,4,No
+10900,68,Female,West,53,670,303,1,Monthly,UPI,Yes,3,No
+10901,34,Male,South,71,1187,419,4,Monthly,Debit Card,No,3,No
+10902,22,Female,South,2,937,202,7,Monthly,UPI,Yes,4,No
+10903,46,Female,North,24,1788,327,0,Yearly,UPI,No,4,No
+10904,21,Male,West,4,423,60,3,Monthly,Credit Card,Yes,0,Yes
+10905,27,Male,East,19,353,323,3,Yearly,Debit Card,No,0,No
+10906,34,Female,West,26,759,207,4,Monthly,Debit Card,Yes,2,No
+10907,27,Male,West,40,550,275,6,Yearly,UPI,No,5,No
+10908,34,Female,East,50,1370,113,7,Monthly,Debit Card,No,2,Yes
+10909,37,Female,North,43,1799,120,5,Yearly,Debit Card,Yes,2,No
+10910,41,Female,West,67,548,96,0,Yearly,Debit Card,No,1,No
+10911,22,Female,West,12,381,142,6,Yearly,UPI,No,3,No
+10912,51,Female,South,67,836,426,2,Yearly,UPI,No,1,Yes
+10913,23,Female,West,27,1217,307,5,Monthly,UPI,No,5,No
+10914,19,Male,East,54,378,61,7,Monthly,Credit Card,No,4,Yes
+10915,30,Male,South,66,1262,54,6,Yearly,Debit Card,No,0,No
+10916,60,Female,North,49,971,75,9,Yearly,Credit Card,No,5,No
+10917,60,Female,South,16,1093,403,5,Yearly,UPI,No,4,Yes
+10918,65,Female,East,2,1226,406,8,Monthly,Credit Card,Yes,5,No
+10919,28,Male,East,60,1215,86,8,Yearly,Debit Card,No,4,No
+10920,68,Female,South,54,263,376,0,Yearly,Debit Card,Yes,0,No
+10921,64,Male,North,30,228,109,0,Monthly,UPI,No,4,No
+10922,40,Female,South,38,571,92,0,Yearly,UPI,Yes,2,No
+10923,33,Female,North,28,1746,6,7,Yearly,Credit Card,No,5,No
+10924,48,Male,South,25,296,364,9,Monthly,UPI,Yes,0,No
+10925,28,Male,East,10,1665,88,6,Yearly,Credit Card,Yes,4,No
+10926,33,Female,West,60,1426,486,2,Yearly,Debit Card,No,2,No
+10927,25,Female,West,42,1634,47,1,Monthly,Debit Card,Yes,2,Yes
+10928,21,Female,North,40,1192,158,3,Yearly,Debit Card,No,3,No
+10929,57,Male,North,42,220,331,2,Monthly,Debit Card,No,2,No
+10930,21,Male,North,47,1774,426,6,Yearly,Debit Card,Yes,1,No
+10931,42,Male,East,37,934,98,9,Yearly,Credit Card,No,0,No
+10932,20,Male,South,22,1325,302,7,Yearly,Debit Card,Yes,0,No
+10933,49,Male,East,57,1269,137,5,Yearly,Credit Card,Yes,0,No
+10934,20,Male,West,27,265,399,2,Yearly,Debit Card,No,4,No
+10935,44,Female,North,41,802,69,5,Monthly,Credit Card,No,5,No
+10936,46,Female,South,34,1387,294,1,Yearly,Credit Card,No,4,Yes
+10937,49,Male,West,32,1334,380,6,Yearly,Credit Card,No,1,No
+10938,67,Female,West,66,537,261,9,Monthly,UPI,No,5,No
+10939,68,Female,West,12,322,471,6,Monthly,Credit Card,Yes,2,No
+10940,36,Male,East,40,1928,390,3,Yearly,Credit Card,Yes,4,No
+10941,38,Female,North,10,646,217,7,Monthly,Debit Card,No,5,Yes
+10942,22,Male,West,48,810,152,3,Yearly,Credit Card,No,2,Yes
+10943,35,Male,North,20,1514,65,6,Monthly,Credit Card,No,5,No
+10944,45,Female,East,39,870,475,3,Monthly,UPI,Yes,2,No
+10945,59,Male,West,60,1635,153,4,Yearly,Debit Card,Yes,5,No
+10946,39,Male,East,66,814,92,6,Monthly,UPI,Yes,4,No
+10947,38,Male,East,65,1096,328,9,Yearly,UPI,No,4,Yes
+10948,23,Male,North,51,480,387,2,Monthly,UPI,No,1,Yes
+10949,18,Male,West,36,1266,400,9,Monthly,Credit Card,Yes,3,No
+10950,22,Male,East,24,1709,282,4,Monthly,UPI,No,0,No
+10951,58,Male,West,27,795,408,2,Yearly,UPI,No,4,No
+10952,29,Male,North,2,902,86,4,Yearly,Debit Card,Yes,4,No
+10953,43,Female,East,31,1274,133,2,Monthly,Debit Card,Yes,2,No
+10954,63,Female,North,57,409,290,9,Yearly,Debit Card,No,3,Yes
+10955,51,Female,West,66,325,386,6,Yearly,Debit Card,Yes,4,No
+10956,66,Male,West,29,691,357,0,Yearly,UPI,No,5,No
+10957,31,Male,North,15,1732,284,8,Monthly,Debit Card,Yes,3,Yes
+10958,43,Female,South,12,1159,274,8,Yearly,Credit Card,Yes,0,No
+10959,62,Female,East,28,1169,296,4,Monthly,UPI,No,5,No
+10960,44,Female,West,24,780,457,8,Monthly,Debit Card,No,2,No
+10961,26,Male,West,21,976,207,9,Monthly,UPI,Yes,1,No
+10962,43,Female,East,10,457,28,5,Monthly,Debit Card,No,5,No
+10963,64,Female,North,18,1411,448,4,Monthly,UPI,Yes,0,Yes
+10964,39,Male,North,14,429,355,2,Yearly,Debit Card,No,5,Yes
+10965,64,Female,North,34,388,315,7,Yearly,Credit Card,Yes,3,Yes
+10966,47,Male,South,58,1638,465,3,Monthly,Debit Card,Yes,3,No
+10967,60,Male,South,22,209,212,9,Yearly,UPI,Yes,0,Yes
+10968,65,Male,West,70,1337,284,2,Yearly,UPI,No,3,No
+10969,34,Female,North,36,1299,209,5,Yearly,Credit Card,Yes,5,Yes
+10970,43,Female,East,45,875,156,7,Yearly,UPI,Yes,1,No
+10971,53,Male,West,36,701,442,8,Yearly,Credit Card,Yes,5,Yes
+10972,18,Female,East,22,284,30,5,Yearly,UPI,Yes,1,No
+10973,25,Female,West,61,248,198,4,Yearly,UPI,No,3,Yes
+10974,66,Female,South,56,1718,340,1,Monthly,Credit Card,No,5,No
+10975,52,Female,West,33,1037,426,1,Monthly,UPI,Yes,3,No
+10976,69,Male,South,45,1207,242,8,Monthly,UPI,Yes,1,No
+10977,32,Female,West,36,888,325,1,Yearly,Credit Card,No,3,Yes
+10978,64,Male,North,20,586,79,1,Yearly,Debit Card,Yes,4,Yes
+10979,39,Male,East,18,1169,439,2,Monthly,Credit Card,No,2,No
+10980,31,Female,North,38,1612,167,2,Yearly,UPI,Yes,5,No
+10981,43,Male,West,67,1205,303,3,Yearly,Debit Card,No,4,No
+10982,45,Female,West,23,417,33,6,Monthly,Debit Card,Yes,3,No
+10983,40,Female,West,16,1924,169,8,Monthly,Debit Card,No,3,No
+10984,31,Male,South,59,1204,341,1,Monthly,Credit Card,No,2,No
+10985,41,Male,East,69,1569,190,3,Yearly,Debit Card,No,3,No
+10986,19,Male,East,68,1453,58,8,Yearly,Debit Card,Yes,2,No
+10987,62,Male,West,21,454,299,1,Yearly,Debit Card,No,5,Yes
+10988,43,Female,West,70,435,46,9,Monthly,UPI,No,1,No
+10989,31,Female,South,12,1249,416,0,Monthly,Credit Card,Yes,2,Yes
+10990,68,Female,North,16,1807,289,9,Yearly,Credit Card,Yes,2,No
+10991,24,Male,North,14,1484,431,7,Monthly,UPI,Yes,4,No
+10992,20,Male,East,61,1989,391,8,Monthly,Debit Card,Yes,3,No
+10993,64,Male,South,71,470,142,6,Yearly,UPI,No,5,No
+10994,40,Female,West,46,322,191,7,Monthly,UPI,Yes,1,No
+10995,63,Male,East,32,855,494,3,Monthly,Debit Card,Yes,0,No
+10996,60,Female,South,15,1480,402,3,Monthly,Debit Card,Yes,2,No
+10997,64,Male,North,44,1879,208,1,Yearly,Credit Card,Yes,0,Yes
+10998,62,Female,South,17,1644,435,7,Yearly,Debit Card,Yes,3,Yes
+10999,35,Female,North,41,458,46,1,Monthly,UPI,Yes,2,No
+11000,55,Male,South,54,1147,354,8,Yearly,UPI,Yes,0,Yes
+11001,52,Male,East,44,246,420,3,Yearly,Debit Card,No,4,No
+11002,68,Female,North,5,1062,292,0,Yearly,Credit Card,No,0,No
+11003,32,Female,East,27,724,430,3,Monthly,UPI,No,4,No
+11004,42,Male,East,43,1087,420,2,Yearly,Debit Card,No,1,No
+11005,54,Male,North,31,407,30,5,Monthly,Credit Card,No,3,No
+11006,45,Female,North,17,1534,375,6,Monthly,Credit Card,Yes,5,No
+11007,27,Male,West,54,946,389,7,Yearly,UPI,Yes,0,No
+11008,56,Female,West,62,348,60,1,Monthly,UPI,Yes,2,Yes
+11009,34,Female,West,32,637,257,5,Yearly,Credit Card,Yes,3,No
+11010,56,Male,East,40,354,126,5,Yearly,Credit Card,No,0,No
+11011,39,Male,East,13,1901,110,9,Monthly,Credit Card,No,2,No
+11012,43,Male,West,35,1313,134,4,Monthly,Debit Card,Yes,2,No
+11013,61,Male,East,5,1921,341,9,Yearly,UPI,Yes,5,No
+11014,42,Male,East,29,557,162,9,Yearly,Credit Card,No,5,No
+11015,34,Female,North,70,1397,380,6,Yearly,UPI,No,2,No
+11016,30,Female,North,25,1440,235,2,Yearly,UPI,No,5,No
+11017,37,Male,East,22,655,459,3,Monthly,UPI,Yes,2,Yes
+11018,42,Male,West,66,975,312,9,Monthly,Credit Card,Yes,0,No
+11019,21,Male,South,45,1832,95,8,Monthly,Debit Card,No,1,No
+11020,27,Female,West,69,828,397,3,Yearly,Credit Card,No,5,Yes
+11021,20,Male,South,1,1422,26,2,Monthly,UPI,Yes,4,No
+11022,58,Male,West,44,1031,294,1,Monthly,Credit Card,Yes,4,Yes
+11023,62,Female,North,39,685,114,4,Monthly,Credit Card,Yes,4,No
+11024,35,Female,East,54,732,53,3,Monthly,UPI,Yes,1,No
+11025,64,Male,East,29,399,133,7,Yearly,UPI,No,2,No
+11026,53,Male,North,54,570,77,6,Monthly,Credit Card,No,2,No
+11027,64,Male,South,16,1213,344,5,Monthly,Credit Card,No,3,Yes
+11028,39,Female,South,20,1052,57,1,Monthly,Credit Card,Yes,4,Yes
+11029,51,Male,South,46,1671,471,2,Monthly,Credit Card,Yes,4,No
+11030,64,Male,North,67,447,360,9,Yearly,Debit Card,Yes,2,No
+11031,25,Male,South,65,987,384,8,Yearly,Credit Card,No,4,No
+11032,57,Female,North,58,463,172,8,Monthly,Debit Card,No,2,No
+11033,66,Female,West,53,1281,49,4,Yearly,UPI,No,2,No
+11034,61,Male,West,1,1525,456,2,Yearly,Debit Card,Yes,5,No
+11035,36,Male,North,66,230,397,1,Yearly,UPI,Yes,2,No
+11036,59,Female,East,29,1721,109,7,Yearly,Debit Card,No,0,Yes
+11037,58,Female,West,70,1472,154,5,Monthly,UPI,Yes,0,No
+11038,54,Female,South,8,804,150,9,Yearly,Credit Card,No,0,No
+11039,23,Female,North,29,1494,208,6,Yearly,Debit Card,No,0,Yes
+11040,69,Female,South,51,1829,366,0,Monthly,Debit Card,No,1,No
+11041,43,Female,South,33,1889,303,0,Monthly,UPI,No,3,No
+11042,51,Female,East,3,1617,171,9,Monthly,UPI,Yes,3,No
+11043,62,Female,South,60,701,205,1,Monthly,Debit Card,Yes,2,No
+11044,23,Female,East,35,1815,138,9,Yearly,UPI,Yes,4,Yes
+11045,54,Male,West,69,1307,215,2,Monthly,Credit Card,Yes,0,No
+11046,50,Male,North,20,1588,52,0,Yearly,Debit Card,Yes,3,Yes
+11047,39,Male,South,39,1085,130,4,Yearly,Credit Card,Yes,3,No
+11048,38,Female,North,4,748,243,2,Monthly,Debit Card,No,0,No
+11049,23,Male,South,19,1565,11,0,Monthly,Credit Card,Yes,1,No
+11050,23,Female,North,45,1038,468,7,Yearly,Debit Card,Yes,1,Yes
+11051,65,Female,South,43,1630,457,5,Yearly,UPI,Yes,3,No
+11052,21,Male,South,13,1648,276,8,Monthly,Debit Card,No,1,No
+11053,47,Female,South,13,1967,389,2,Monthly,Credit Card,Yes,5,No
+11054,28,Male,South,60,1316,375,8,Monthly,Debit Card,No,0,No
+11055,47,Male,South,57,1047,41,8,Yearly,Credit Card,Yes,3,Yes
+11056,48,Male,South,52,813,491,0,Yearly,Credit Card,Yes,0,No
+11057,41,Female,South,53,611,215,2,Monthly,Credit Card,Yes,1,No
+11058,26,Male,South,43,631,169,5,Yearly,UPI,No,0,No
+11059,20,Female,South,42,877,129,7,Monthly,Debit Card,No,1,No
+11060,68,Male,North,26,358,341,3,Yearly,Credit Card,Yes,1,No
+11061,48,Male,East,23,213,196,4,Yearly,UPI,Yes,0,No
+11062,57,Male,South,43,572,222,8,Monthly,Credit Card,Yes,1,No
+11063,54,Female,East,28,424,218,5,Monthly,Debit Card,No,5,Yes
+11064,53,Female,South,9,1728,66,6,Monthly,UPI,No,2,Yes
+11065,41,Female,South,20,1296,332,6,Yearly,Credit Card,Yes,0,No
+11066,48,Male,North,56,1472,449,3,Yearly,Credit Card,No,2,Yes
+11067,23,Male,West,39,710,385,3,Monthly,Credit Card,No,0,No
+11068,19,Female,West,51,802,165,3,Yearly,Debit Card,No,1,No
+11069,37,Female,North,12,415,70,4,Monthly,UPI,No,1,No
+11070,45,Female,East,55,1825,290,4,Yearly,UPI,Yes,3,No
+11071,28,Female,West,11,1764,243,7,Monthly,UPI,Yes,5,No
+11072,21,Female,North,26,1187,24,8,Yearly,Credit Card,No,3,Yes
+11073,32,Female,North,42,1443,192,1,Yearly,UPI,No,2,No
+11074,23,Male,West,27,1039,86,6,Yearly,Credit Card,No,1,Yes
+11075,66,Female,East,11,926,367,0,Yearly,Debit Card,Yes,3,No
+11076,47,Male,North,38,1444,206,0,Monthly,UPI,Yes,1,No
+11077,55,Male,South,43,1612,412,3,Yearly,Credit Card,No,0,No
+11078,68,Female,East,19,753,136,9,Monthly,UPI,No,3,No
+11079,19,Female,East,64,1870,41,6,Monthly,UPI,No,2,No
+11080,32,Male,West,6,1265,136,1,Monthly,Debit Card,No,3,No
+11081,28,Female,West,46,875,81,1,Monthly,UPI,Yes,1,No
+11082,25,Female,South,42,1072,93,0,Yearly,Debit Card,Yes,4,No
+11083,43,Male,North,65,482,465,9,Monthly,UPI,Yes,4,No
+11084,68,Male,West,59,1281,406,1,Yearly,UPI,Yes,5,No
+11085,62,Male,West,52,1033,257,6,Yearly,UPI,Yes,1,Yes
+11086,61,Female,East,47,736,348,8,Yearly,UPI,Yes,0,Yes
+11087,22,Male,West,7,1296,198,5,Yearly,UPI,No,3,Yes
+11088,23,Female,West,11,1122,180,9,Monthly,UPI,No,4,Yes
+11089,43,Male,West,61,1352,37,1,Yearly,Debit Card,Yes,0,No
+11090,21,Male,West,68,1822,62,9,Monthly,Debit Card,Yes,1,No
+11091,36,Male,East,25,1041,471,9,Yearly,Credit Card,Yes,0,No
+11092,37,Female,South,12,1649,205,8,Yearly,UPI,No,1,No
+11093,50,Female,South,26,1147,32,6,Monthly,Debit Card,No,5,No
+11094,37,Male,North,12,864,39,0,Yearly,UPI,No,3,No
+11095,66,Male,West,43,1917,491,8,Yearly,UPI,No,0,No
+11096,29,Male,East,51,1348,129,1,Yearly,Debit Card,Yes,3,No
+11097,64,Female,North,37,266,398,3,Yearly,UPI,No,0,No
+11098,18,Male,North,46,205,325,8,Yearly,Debit Card,Yes,1,No
+11099,43,Female,South,53,836,46,3,Monthly,Debit Card,No,1,No
+11100,31,Male,East,13,513,89,2,Yearly,Credit Card,No,0,No
+11101,55,Male,East,54,1549,397,0,Yearly,Credit Card,No,5,Yes
+11102,54,Male,East,57,764,192,6,Monthly,Credit Card,No,1,No
+11103,28,Male,South,4,1801,115,5,Yearly,Credit Card,Yes,2,No
+11104,53,Male,South,49,1025,275,9,Monthly,UPI,Yes,2,No
+11105,30,Male,South,7,705,487,3,Yearly,UPI,Yes,3,No
+11106,60,Female,South,11,1305,445,5,Yearly,Credit Card,Yes,2,No
+11107,20,Male,South,54,1822,329,5,Monthly,Debit Card,Yes,2,No
+11108,50,Female,West,45,1225,109,3,Yearly,Debit Card,Yes,5,No
+11109,23,Male,West,23,403,410,5,Yearly,Debit Card,Yes,5,No
+11110,67,Male,East,28,861,324,9,Monthly,Debit Card,No,4,No
+11111,27,Female,North,57,1004,45,7,Monthly,UPI,Yes,4,No
+11112,22,Male,East,26,603,219,2,Yearly,Debit Card,No,5,Yes
+11113,40,Female,North,25,1326,75,3,Monthly,Debit Card,Yes,4,No
+11114,27,Female,South,54,735,60,9,Yearly,Credit Card,No,5,Yes
+11115,61,Male,North,29,1591,411,0,Monthly,Debit Card,Yes,4,No
+11116,19,Female,East,36,1435,240,3,Yearly,UPI,No,1,No
+11117,30,Female,East,14,776,285,9,Monthly,Debit Card,Yes,5,Yes
+11118,57,Male,North,35,1432,479,9,Monthly,Debit Card,Yes,3,No
+11119,19,Female,West,30,962,109,8,Monthly,UPI,Yes,3,No
+11120,37,Male,South,17,316,394,7,Monthly,Credit Card,Yes,5,Yes
+11121,18,Male,South,67,827,379,3,Monthly,UPI,No,2,Yes
+11122,54,Male,East,30,948,166,6,Monthly,Credit Card,Yes,3,No
+11123,26,Male,West,45,1701,195,9,Monthly,Debit Card,Yes,2,No
+11124,34,Female,North,51,304,13,2,Monthly,Credit Card,No,3,No
+11125,26,Male,South,47,694,64,8,Monthly,Credit Card,Yes,0,No
+11126,28,Male,West,53,1994,385,9,Yearly,Credit Card,No,0,No
+11127,32,Female,South,64,245,309,3,Monthly,Debit Card,No,5,No
+11128,41,Male,West,38,1022,229,1,Yearly,Credit Card,Yes,3,No
+11129,55,Male,West,64,1554,311,9,Monthly,Credit Card,Yes,1,No
+11130,52,Female,East,7,1439,192,4,Yearly,Debit Card,No,2,No
+11131,47,Female,South,22,1181,74,1,Yearly,UPI,Yes,3,No
+11132,48,Female,North,41,1159,297,9,Monthly,UPI,No,5,No
+11133,66,Female,East,10,1715,291,5,Monthly,UPI,Yes,2,No
+11134,22,Female,East,57,1044,486,9,Yearly,Debit Card,Yes,4,No
+11135,61,Female,North,7,648,173,0,Yearly,Debit Card,No,5,Yes
+11136,67,Female,East,50,735,66,5,Monthly,UPI,Yes,3,No
+11137,31,Male,West,52,710,353,3,Monthly,Credit Card,Yes,1,No
+11138,28,Female,West,33,1681,446,2,Monthly,UPI,Yes,4,No
+11139,26,Female,South,1,1770,18,1,Yearly,Debit Card,No,5,No
+11140,51,Female,South,53,1759,168,6,Monthly,Credit Card,Yes,3,No
+11141,29,Male,North,60,739,424,8,Monthly,Credit Card,No,0,No
+11142,52,Male,South,34,1707,249,2,Monthly,Debit Card,Yes,3,No
+11143,52,Female,West,4,215,339,5,Monthly,Credit Card,No,0,Yes
+11144,18,Female,North,17,1794,12,8,Monthly,UPI,Yes,0,No
+11145,57,Female,North,4,442,158,1,Yearly,Debit Card,Yes,5,No
+11146,39,Male,South,43,1430,40,6,Yearly,Debit Card,No,3,No
+11147,46,Male,West,4,1111,52,4,Monthly,Debit Card,Yes,3,No
+11148,25,Female,North,1,1494,89,4,Monthly,Debit Card,No,0,No
+11149,28,Male,West,71,960,32,6,Yearly,Credit Card,Yes,2,Yes
+11150,58,Female,West,50,904,200,8,Monthly,Debit Card,No,4,No
+11151,54,Male,West,61,1953,450,3,Yearly,Debit Card,Yes,1,Yes
+11152,31,Male,South,35,314,212,8,Monthly,Credit Card,No,3,No
+11153,47,Female,East,8,1803,474,9,Yearly,Debit Card,Yes,4,No
+11154,52,Female,East,24,1522,208,8,Yearly,Credit Card,No,4,No
+11155,38,Female,North,36,1706,468,3,Monthly,Credit Card,No,2,No
+11156,54,Female,West,50,596,311,2,Yearly,Debit Card,Yes,4,No
+11157,22,Male,South,43,593,108,1,Monthly,UPI,No,3,Yes
+11158,36,Male,West,27,1298,234,8,Yearly,Debit Card,No,5,No
+11159,31,Male,West,32,1177,430,1,Monthly,UPI,Yes,5,Yes
+11160,43,Female,South,18,1705,105,5,Monthly,Credit Card,Yes,4,Yes
+11161,21,Male,East,28,1326,33,4,Monthly,UPI,Yes,3,Yes
+11162,42,Female,West,29,496,131,4,Yearly,Debit Card,Yes,3,No
+11163,62,Male,West,16,1201,342,3,Monthly,Debit Card,Yes,0,No
+11164,59,Female,East,47,377,14,5,Monthly,UPI,Yes,2,No
+11165,42,Female,South,59,1438,110,4,Monthly,Debit Card,No,1,No
+11166,35,Male,North,31,1166,171,3,Yearly,UPI,No,0,Yes
+11167,57,Female,East,4,514,470,8,Monthly,Credit Card,No,1,No
+11168,25,Female,North,37,1262,261,5,Yearly,UPI,Yes,3,Yes
+11169,56,Male,North,17,458,299,9,Yearly,UPI,Yes,5,No
+11170,57,Female,East,39,1939,281,9,Yearly,UPI,No,0,Yes
+11171,31,Female,West,48,206,69,9,Monthly,UPI,No,4,No
+11172,49,Female,North,46,248,275,2,Monthly,Credit Card,Yes,4,No
+11173,68,Male,North,48,1761,392,9,Yearly,Credit Card,No,1,No
+11174,55,Male,South,39,360,192,5,Monthly,Credit Card,Yes,3,No
+11175,50,Female,West,4,375,321,0,Monthly,UPI,Yes,5,No
+11176,40,Male,North,30,1814,408,4,Yearly,Credit Card,No,1,Yes
+11177,32,Female,South,30,1225,142,9,Yearly,Debit Card,Yes,5,No
+11178,50,Female,West,22,1200,347,5,Monthly,Credit Card,Yes,2,No
+11179,42,Female,East,66,654,109,7,Yearly,UPI,Yes,5,Yes
+11180,34,Female,East,12,1867,38,8,Monthly,Debit Card,Yes,4,No
+11181,50,Female,South,36,475,384,2,Yearly,UPI,No,0,Yes
+11182,64,Male,East,18,697,114,1,Monthly,Debit Card,Yes,0,No
+11183,19,Female,North,53,1852,436,3,Monthly,UPI,Yes,0,Yes
+11184,31,Male,West,71,875,37,7,Yearly,UPI,No,5,No
+11185,57,Male,North,1,1251,358,7,Monthly,Debit Card,Yes,4,No
+11186,57,Female,North,58,1556,235,2,Monthly,Credit Card,Yes,5,Yes
+11187,68,Female,East,6,1224,321,3,Yearly,Debit Card,No,3,No
+11188,56,Male,North,70,1411,270,2,Monthly,Debit Card,No,4,No
+11189,68,Male,East,44,255,186,9,Monthly,Debit Card,Yes,4,No
+11190,23,Male,West,24,746,344,1,Monthly,Debit Card,Yes,5,No
+11191,23,Female,West,19,1335,69,3,Yearly,Debit Card,No,5,No
+11192,20,Male,North,18,1533,337,5,Yearly,UPI,Yes,0,No
+11193,24,Female,South,30,235,5,4,Yearly,UPI,Yes,4,Yes
+11194,68,Female,East,42,638,137,2,Yearly,Credit Card,Yes,0,Yes
+11195,25,Female,East,33,1952,84,1,Yearly,Credit Card,No,3,No
+11196,59,Male,North,12,1815,275,8,Monthly,Debit Card,Yes,2,Yes
+11197,69,Female,East,27,794,245,0,Monthly,Credit Card,No,0,No
+11198,32,Female,East,39,1800,32,8,Monthly,Credit Card,No,5,No
+11199,64,Female,South,9,1548,227,0,Yearly,Debit Card,No,1,No
+11200,46,Female,South,21,1863,27,6,Monthly,UPI,No,2,Yes
+11201,50,Female,North,29,506,113,5,Yearly,UPI,Yes,3,No
+11202,69,Male,South,33,1757,111,6,Monthly,Credit Card,No,5,No
+11203,47,Female,North,62,1951,149,2,Yearly,UPI,Yes,2,Yes
+11204,56,Female,West,15,818,373,2,Monthly,UPI,No,5,No
+11205,44,Male,North,2,1332,358,0,Monthly,Credit Card,No,0,No
+11206,53,Female,West,52,1595,401,3,Yearly,Debit Card,Yes,5,Yes
+11207,46,Male,North,44,556,402,1,Monthly,Credit Card,No,3,No
+11208,55,Female,East,54,380,143,9,Monthly,Credit Card,No,1,Yes
+11209,50,Male,South,18,1579,288,7,Yearly,Credit Card,Yes,0,No
+11210,54,Male,West,3,1899,302,2,Monthly,Debit Card,No,0,No
+11211,44,Female,North,7,267,484,6,Monthly,Debit Card,No,3,No
+11212,50,Female,South,43,491,103,6,Yearly,Debit Card,No,3,No
+11213,21,Female,North,38,891,321,8,Yearly,Debit Card,Yes,2,No
+11214,39,Male,South,37,380,127,5,Yearly,Credit Card,No,1,No
+11215,19,Male,South,58,1689,324,0,Yearly,UPI,Yes,5,No
+11216,27,Male,North,33,633,291,7,Yearly,Credit Card,Yes,2,Yes
+11217,22,Female,West,59,1687,85,0,Monthly,Debit Card,Yes,5,Yes
+11218,27,Male,West,11,1904,499,2,Yearly,UPI,No,5,No
+11219,50,Male,East,68,1113,461,4,Yearly,Credit Card,No,5,No
+11220,55,Female,South,68,1757,14,7,Monthly,UPI,No,2,Yes
+11221,30,Male,East,22,265,12,8,Monthly,Debit Card,No,0,Yes
+11222,48,Male,East,66,1244,409,6,Monthly,UPI,Yes,3,No
+11223,64,Female,North,44,1835,209,8,Monthly,UPI,Yes,0,No
+11224,53,Male,North,6,583,319,2,Monthly,Debit Card,No,1,No
+11225,62,Female,North,42,1838,438,4,Yearly,UPI,No,2,No
+11226,41,Female,South,25,1782,201,9,Monthly,Credit Card,Yes,1,No
+11227,69,Female,North,57,238,202,7,Yearly,UPI,No,3,No
+11228,32,Female,North,55,1508,34,0,Monthly,Credit Card,No,3,No
+11229,46,Female,South,16,1021,483,7,Yearly,UPI,No,4,Yes
+11230,25,Male,South,14,801,405,6,Monthly,UPI,No,1,No
+11231,22,Male,West,39,1820,463,0,Yearly,Debit Card,No,0,No
+11232,46,Female,North,28,984,24,9,Yearly,Debit Card,No,1,No
+11233,64,Female,North,51,1559,52,9,Yearly,Credit Card,Yes,2,Yes
+11234,21,Male,North,49,1411,461,5,Yearly,Debit Card,Yes,3,No
+11235,29,Female,West,9,870,134,0,Yearly,Debit Card,Yes,3,Yes
+11236,62,Female,North,58,1466,297,1,Yearly,Debit Card,Yes,1,Yes
+11237,19,Female,West,45,1296,389,4,Yearly,Debit Card,No,1,No
+11238,44,Male,East,22,678,136,1,Yearly,Debit Card,No,5,No
+11239,48,Male,West,32,760,360,9,Yearly,Credit Card,Yes,1,No
+11240,68,Female,East,69,300,58,0,Yearly,Credit Card,Yes,5,No
+11241,68,Female,North,69,713,382,5,Monthly,Debit Card,Yes,2,No
+11242,53,Male,East,42,1979,285,7,Yearly,Debit Card,Yes,2,No
+11243,53,Male,West,53,375,391,7,Yearly,Credit Card,Yes,0,No
+11244,43,Female,South,59,437,269,7,Monthly,UPI,No,1,Yes
+11245,60,Female,East,39,1109,474,5,Yearly,Credit Card,No,0,No
+11246,44,Male,East,15,1282,219,2,Yearly,UPI,Yes,4,No
+11247,22,Male,North,71,1322,464,0,Monthly,Debit Card,Yes,2,Yes
+11248,37,Male,West,29,1070,462,1,Monthly,Debit Card,No,3,No
+11249,28,Female,East,3,694,294,4,Yearly,Credit Card,No,5,No
+11250,27,Male,East,10,1146,47,9,Monthly,Debit Card,No,4,No
+11251,57,Female,East,29,1737,78,4,Yearly,UPI,Yes,3,No
+11252,55,Male,East,35,954,354,9,Yearly,UPI,No,4,No
+11253,23,Male,South,6,1520,282,0,Yearly,Credit Card,Yes,0,Yes
+11254,25,Male,West,12,410,330,0,Monthly,UPI,Yes,0,Yes
+11255,40,Male,North,38,1346,246,8,Yearly,Credit Card,No,5,No
+11256,64,Female,North,19,1452,134,1,Yearly,Credit Card,No,2,No
+11257,43,Female,South,67,1817,354,6,Monthly,UPI,No,5,No
+11258,63,Male,West,8,1879,198,9,Yearly,UPI,Yes,3,No
+11259,60,Female,East,8,1611,36,3,Yearly,UPI,No,4,No
+11260,29,Male,South,47,339,110,6,Yearly,UPI,No,5,No
+11261,43,Male,West,4,740,404,7,Yearly,UPI,Yes,1,Yes
+11262,30,Male,East,51,1614,208,4,Yearly,UPI,No,1,Yes
+11263,57,Male,South,67,469,5,0,Yearly,UPI,No,2,No
+11264,35,Female,West,45,1982,249,3,Monthly,Debit Card,Yes,5,No
+11265,42,Male,North,8,1235,76,9,Yearly,Credit Card,Yes,3,No
+11266,50,Male,North,16,1612,436,2,Yearly,Credit Card,Yes,1,No
+11267,64,Female,West,67,1560,310,9,Monthly,UPI,Yes,2,No
+11268,57,Male,North,9,705,401,4,Yearly,Credit Card,Yes,5,No
+11269,60,Male,West,60,1329,19,9,Yearly,UPI,No,2,No
+11270,29,Male,East,71,231,57,9,Monthly,Debit Card,No,3,No
+11271,61,Female,West,15,1297,432,5,Monthly,Credit Card,Yes,1,No
+11272,53,Male,East,71,1394,12,1,Monthly,Credit Card,No,1,No
+11273,65,Female,South,41,1292,334,6,Monthly,Debit Card,No,1,Yes
+11274,21,Male,West,22,1012,50,2,Monthly,Debit Card,Yes,0,No
+11275,22,Male,South,24,561,329,0,Monthly,Debit Card,Yes,1,No
+11276,54,Female,North,44,1872,118,9,Monthly,Credit Card,Yes,4,No
+11277,25,Male,East,1,1656,151,2,Yearly,Credit Card,No,0,No
+11278,59,Male,West,10,1128,499,8,Yearly,Debit Card,Yes,5,No
+11279,66,Female,South,56,299,170,9,Yearly,Debit Card,No,0,Yes
+11280,45,Female,East,50,1881,383,5,Monthly,Debit Card,No,0,No
+11281,48,Female,East,12,208,143,5,Yearly,Debit Card,No,0,Yes
+11282,26,Female,North,60,1797,121,3,Monthly,Debit Card,No,2,Yes
+11283,68,Female,North,26,896,303,7,Yearly,UPI,Yes,4,No
+11284,46,Male,East,41,1252,280,4,Yearly,Debit Card,No,3,No
+11285,31,Female,East,36,1337,408,6,Yearly,UPI,Yes,1,No
+11286,57,Male,West,23,661,281,8,Yearly,Credit Card,No,0,No
+11287,58,Male,East,43,1120,342,4,Monthly,Credit Card,Yes,3,No
+11288,39,Male,West,6,1366,317,4,Monthly,UPI,Yes,2,Yes
+11289,28,Female,East,69,589,182,3,Yearly,Debit Card,Yes,3,Yes
+11290,40,Female,North,43,831,334,5,Monthly,Credit Card,No,0,No
+11291,18,Male,West,25,881,358,1,Monthly,Debit Card,No,5,Yes
+11292,63,Female,South,18,356,158,2,Yearly,Debit Card,No,4,No
+11293,54,Female,North,62,534,418,0,Monthly,UPI,Yes,3,No
+11294,38,Female,West,13,459,205,1,Monthly,Credit Card,No,0,No
+11295,43,Female,West,43,281,370,1,Monthly,Credit Card,No,0,Yes
+11296,63,Male,South,28,953,119,7,Monthly,UPI,No,1,No
+11297,53,Male,West,18,1664,163,7,Yearly,Debit Card,Yes,5,No
+11298,40,Female,East,59,1395,46,1,Yearly,Debit Card,No,1,Yes
+11299,18,Male,South,60,1454,251,5,Monthly,Credit Card,No,5,No
+11300,68,Female,North,63,919,72,4,Yearly,UPI,Yes,4,No
+11301,57,Female,North,57,274,449,2,Yearly,UPI,Yes,1,No
+11302,32,Male,East,51,1493,449,4,Yearly,Debit Card,Yes,4,No
+11303,38,Male,North,56,825,330,4,Monthly,Debit Card,Yes,2,Yes
+11304,64,Male,West,27,261,338,4,Monthly,UPI,Yes,2,No
+11305,26,Female,West,32,1073,200,2,Yearly,Credit Card,Yes,5,No
+11306,26,Male,East,9,519,94,2,Yearly,Debit Card,No,5,Yes
+11307,27,Female,North,68,301,115,3,Monthly,UPI,No,1,No
+11308,69,Male,North,46,1652,372,6,Yearly,UPI,Yes,2,Yes
+11309,43,Male,East,67,1073,363,1,Monthly,UPI,No,3,No
+11310,58,Female,South,26,1945,149,9,Yearly,Credit Card,Yes,3,Yes
+11311,52,Female,North,8,1153,279,3,Monthly,Debit Card,No,3,No
+11312,69,Female,South,6,454,183,3,Monthly,Debit Card,Yes,2,No
+11313,42,Female,North,24,1755,245,0,Monthly,Debit Card,Yes,3,No
+11314,43,Female,North,48,769,330,9,Monthly,Credit Card,No,4,No
+11315,28,Female,North,45,311,323,7,Yearly,Debit Card,No,0,No
+11316,55,Female,North,13,1184,481,0,Monthly,Debit Card,No,5,No
+11317,19,Female,West,69,1536,335,7,Yearly,Debit Card,No,1,No
+11318,24,Male,South,25,1197,468,6,Monthly,Debit Card,No,4,No
+11319,35,Female,South,20,660,418,8,Monthly,Credit Card,No,3,No
+11320,44,Female,North,66,907,157,7,Yearly,UPI,No,0,No
+11321,51,Male,North,45,1086,108,4,Yearly,UPI,No,1,No
+11322,44,Female,South,47,1685,79,7,Yearly,Debit Card,Yes,4,No
+11323,34,Male,West,63,1315,132,9,Monthly,Debit Card,No,1,Yes
+11324,60,Male,East,55,1275,203,2,Monthly,Debit Card,No,5,No
+11325,61,Female,East,19,719,158,9,Yearly,Credit Card,Yes,2,Yes
+11326,68,Male,South,35,1011,60,6,Monthly,Debit Card,Yes,3,No
+11327,41,Female,North,53,1321,282,3,Yearly,Credit Card,Yes,4,Yes
+11328,42,Male,North,26,435,349,4,Monthly,Debit Card,Yes,4,No
+11329,24,Male,West,14,1597,23,8,Monthly,Debit Card,No,0,No
+11330,69,Male,East,45,1804,163,6,Monthly,UPI,No,0,No
+11331,23,Female,West,44,1126,30,3,Yearly,Debit Card,Yes,0,No
+11332,41,Female,East,65,756,430,5,Monthly,Credit Card,Yes,1,No
+11333,50,Male,South,51,848,173,9,Yearly,UPI,No,3,No
+11334,66,Male,East,43,433,488,6,Yearly,Credit Card,No,1,No
+11335,46,Female,West,23,1255,27,9,Monthly,UPI,No,3,No
+11336,60,Female,West,56,1512,51,8,Yearly,Credit Card,No,4,No
+11337,39,Male,West,19,1861,17,3,Yearly,UPI,Yes,1,No
+11338,43,Male,South,55,778,221,9,Monthly,Credit Card,No,1,Yes
+11339,45,Female,East,60,741,326,2,Yearly,Credit Card,Yes,1,No
+11340,67,Female,East,59,313,198,7,Yearly,Debit Card,Yes,2,No
+11341,38,Female,West,33,403,148,0,Monthly,UPI,Yes,5,No
+11342,66,Female,East,19,1252,77,8,Monthly,UPI,No,3,No
+11343,24,Female,North,28,842,160,0,Monthly,Debit Card,Yes,3,No
+11344,34,Male,North,52,673,81,1,Yearly,Credit Card,No,1,No
+11345,37,Female,North,49,896,423,7,Yearly,Credit Card,Yes,2,Yes
+11346,58,Male,East,37,452,173,8,Monthly,UPI,No,1,No
+11347,66,Female,South,26,1104,465,6,Yearly,Credit Card,Yes,3,Yes
+11348,37,Male,South,40,585,291,2,Monthly,UPI,Yes,5,No
+11349,39,Female,South,38,261,89,6,Monthly,UPI,No,5,No
+11350,45,Female,South,54,714,420,5,Monthly,Credit Card,No,4,Yes
+11351,57,Male,North,22,629,186,1,Yearly,Credit Card,Yes,2,No
+11352,66,Male,North,16,779,486,2,Yearly,Credit Card,Yes,5,No
+11353,24,Female,West,28,1760,460,9,Monthly,Debit Card,No,2,Yes
+11354,18,Female,East,35,1914,319,9,Monthly,UPI,Yes,1,No
+11355,49,Female,East,60,1364,301,4,Yearly,Credit Card,No,4,Yes
+11356,30,Female,South,45,942,116,9,Monthly,Debit Card,No,3,No
+11357,47,Female,North,46,1523,454,3,Yearly,Credit Card,Yes,5,No
+11358,40,Male,South,55,874,234,1,Monthly,UPI,No,5,No
+11359,68,Male,West,26,510,100,3,Monthly,Debit Card,Yes,0,No
+11360,36,Female,East,25,670,442,7,Yearly,UPI,No,3,No
+11361,49,Male,East,65,1616,172,4,Yearly,Credit Card,No,5,Yes
+11362,47,Male,South,6,1865,382,4,Yearly,Credit Card,Yes,5,No
+11363,46,Male,West,23,1668,160,9,Yearly,Credit Card,No,3,No
+11364,66,Female,East,64,1981,425,2,Yearly,Debit Card,Yes,4,Yes
+11365,62,Male,West,43,1008,109,7,Monthly,Debit Card,No,2,No
+11366,46,Female,West,23,371,197,5,Monthly,Debit Card,No,3,Yes
+11367,47,Male,South,30,775,493,1,Yearly,Debit Card,No,2,No
+11368,33,Female,North,18,230,334,1,Yearly,Credit Card,No,4,No
+11369,57,Male,South,21,246,443,8,Monthly,Credit Card,Yes,4,No
+11370,36,Female,North,57,329,136,6,Monthly,Credit Card,No,1,No
+11371,35,Female,West,23,551,359,9,Yearly,Debit Card,No,0,No
+11372,18,Male,North,45,1177,386,8,Yearly,Debit Card,No,4,Yes
+11373,31,Female,West,44,1845,142,5,Monthly,Credit Card,Yes,4,No
+11374,68,Female,East,47,1804,435,4,Yearly,Credit Card,Yes,2,No
+11375,64,Female,East,40,257,335,0,Monthly,Debit Card,Yes,4,No
+11376,67,Female,East,51,1329,274,5,Monthly,UPI,Yes,3,No
+11377,19,Female,South,42,1011,42,5,Yearly,Credit Card,No,1,Yes
+11378,45,Female,South,7,1553,400,2,Monthly,Credit Card,No,1,No
+11379,66,Female,West,50,967,49,2,Monthly,Credit Card,No,3,Yes
+11380,67,Female,East,48,882,405,2,Monthly,Debit Card,Yes,5,Yes
+11381,47,Male,South,6,1606,468,2,Yearly,Credit Card,Yes,4,No
+11382,55,Male,East,9,1385,167,6,Monthly,Credit Card,No,0,Yes
+11383,68,Female,South,57,1196,454,9,Yearly,Credit Card,No,4,Yes
+11384,21,Female,North,31,485,335,1,Monthly,Credit Card,No,1,No
+11385,18,Male,North,21,1294,257,9,Monthly,Credit Card,Yes,0,Yes
+11386,25,Male,East,40,1990,173,9,Monthly,UPI,No,5,Yes
+11387,46,Male,West,45,1677,455,1,Monthly,UPI,No,2,Yes
+11388,56,Female,South,49,1085,289,2,Monthly,Credit Card,Yes,2,Yes
+11389,20,Male,South,20,1790,278,9,Yearly,Credit Card,Yes,4,No
+11390,49,Female,North,17,596,24,6,Yearly,Credit Card,No,4,No
+11391,27,Female,North,28,1738,243,2,Monthly,Credit Card,Yes,0,No
+11392,27,Male,West,41,225,274,6,Yearly,Debit Card,No,0,No
+11393,36,Female,West,66,512,422,8,Yearly,Debit Card,No,5,Yes
+11394,63,Female,West,25,325,437,9,Monthly,Debit Card,No,4,Yes
+11395,51,Female,East,58,1631,314,3,Yearly,UPI,No,1,Yes
+11396,50,Female,North,41,1788,35,6,Yearly,Credit Card,Yes,2,No
+11397,40,Male,East,6,1421,318,8,Yearly,Debit Card,Yes,5,No
+11398,45,Male,North,38,1010,108,7,Yearly,Credit Card,Yes,0,No
+11399,49,Female,North,6,387,174,7,Monthly,Credit Card,No,1,No
+11400,67,Female,South,45,897,190,8,Yearly,UPI,No,4,Yes
+11401,24,Male,North,14,1009,132,4,Monthly,UPI,No,3,No
+11402,46,Female,North,66,915,214,4,Monthly,Debit Card,Yes,0,No
+11403,25,Male,East,40,1707,418,2,Yearly,Debit Card,Yes,5,No
+11404,18,Female,North,3,649,285,4,Monthly,UPI,No,3,No
+11405,20,Female,East,24,722,451,7,Yearly,UPI,Yes,1,No
+11406,41,Male,West,19,1577,257,4,Monthly,Credit Card,Yes,2,No
+11407,40,Male,North,18,1185,23,3,Yearly,Credit Card,Yes,1,No
+11408,25,Male,North,64,857,204,7,Yearly,Debit Card,Yes,2,No
+11409,64,Male,East,35,796,224,6,Monthly,Debit Card,No,1,No
+11410,54,Female,West,62,299,140,5,Yearly,UPI,Yes,0,Yes
+11411,20,Male,South,1,815,227,4,Yearly,Debit Card,No,0,No
+11412,68,Female,West,25,1147,7,4,Yearly,Credit Card,Yes,5,No
+11413,50,Male,East,45,1781,455,9,Yearly,UPI,No,3,Yes
+11414,45,Male,West,49,755,240,1,Monthly,Credit Card,No,1,No
+11415,64,Female,East,16,477,346,3,Monthly,UPI,Yes,1,Yes
+11416,25,Male,East,19,1916,469,7,Monthly,UPI,No,3,No
+11417,51,Male,South,23,1922,232,7,Yearly,Credit Card,No,4,No
+11418,52,Male,North,25,1849,405,0,Monthly,Debit Card,Yes,5,No
+11419,49,Male,East,16,690,146,1,Yearly,Debit Card,No,1,Yes
+11420,41,Female,East,54,454,13,4,Yearly,Debit Card,Yes,5,No
+11421,31,Female,South,1,580,194,8,Yearly,Debit Card,No,1,No
+11422,49,Male,East,42,1091,354,9,Monthly,Credit Card,Yes,1,No
+11423,63,Male,North,19,741,409,6,Monthly,UPI,Yes,4,No
+11424,60,Male,South,34,1487,464,9,Monthly,Credit Card,Yes,0,No
+11425,33,Female,North,55,1833,169,4,Monthly,Debit Card,Yes,5,No
+11426,21,Female,North,18,1024,484,0,Yearly,Debit Card,Yes,3,Yes
+11427,69,Female,South,34,1078,143,5,Monthly,Credit Card,No,5,Yes
+11428,54,Female,East,45,1552,280,7,Monthly,UPI,No,4,No
+11429,38,Male,North,6,1338,295,6,Monthly,Credit Card,Yes,2,Yes
+11430,31,Male,North,21,1499,57,1,Monthly,Credit Card,No,2,No
+11431,48,Male,North,70,1711,179,4,Yearly,Credit Card,No,4,Yes
+11432,65,Female,North,48,480,114,3,Monthly,UPI,No,4,No
+11433,35,Male,South,39,1498,207,8,Monthly,Credit Card,Yes,0,No
+11434,24,Female,South,31,972,440,9,Monthly,Credit Card,Yes,5,No
+11435,27,Female,West,10,1042,140,0,Yearly,Debit Card,No,5,No
+11436,24,Male,West,30,918,8,5,Monthly,Credit Card,Yes,2,Yes
+11437,50,Male,North,18,527,159,2,Monthly,Debit Card,Yes,3,No
+11438,40,Male,East,60,410,176,8,Monthly,Debit Card,No,5,No
+11439,38,Female,North,15,926,428,4,Yearly,Debit Card,Yes,1,No
+11440,36,Female,East,4,1122,362,5,Yearly,UPI,Yes,1,No
+11441,65,Male,North,63,751,51,8,Monthly,Debit Card,Yes,0,No
+11442,36,Male,West,40,225,98,8,Monthly,Credit Card,Yes,0,No
+11443,53,Female,West,9,226,432,7,Yearly,Credit Card,Yes,2,No
+11444,46,Male,East,9,901,52,8,Yearly,Debit Card,No,3,No
+11445,35,Female,North,26,1306,244,3,Yearly,Debit Card,Yes,3,No
+11446,19,Female,East,4,881,351,5,Yearly,Credit Card,Yes,4,No
+11447,18,Male,West,16,612,217,4,Yearly,Debit Card,No,0,No
+11448,64,Male,North,15,366,440,4,Monthly,UPI,No,5,Yes
+11449,22,Male,North,52,1923,344,3,Monthly,Debit Card,Yes,1,No
+11450,37,Male,East,69,368,328,1,Monthly,UPI,No,5,No
+11451,28,Female,South,5,428,143,5,Monthly,UPI,Yes,1,No
+11452,59,Female,East,20,1832,209,8,Yearly,UPI,No,2,No
+11453,19,Female,West,18,566,385,0,Yearly,Debit Card,Yes,1,No
+11454,20,Male,West,2,727,77,6,Yearly,UPI,No,5,No
+11455,40,Female,West,13,990,8,5,Yearly,UPI,Yes,5,No
+11456,29,Male,West,4,1870,80,2,Yearly,Debit Card,No,3,No
+11457,37,Male,West,42,1761,333,0,Monthly,UPI,Yes,3,Yes
+11458,22,Male,South,61,723,81,3,Monthly,Debit Card,Yes,0,Yes
+11459,54,Male,North,8,1295,308,8,Monthly,Credit Card,Yes,5,Yes
+11460,55,Male,East,67,1868,260,1,Monthly,UPI,No,2,No
+11461,47,Male,East,63,305,414,2,Monthly,Debit Card,No,1,No
+11462,26,Female,West,9,931,106,1,Yearly,Credit Card,Yes,0,Yes
+11463,51,Male,East,11,1164,110,1,Yearly,UPI,Yes,4,No
+11464,61,Female,West,42,1912,337,9,Yearly,UPI,Yes,4,No
+11465,52,Female,South,13,1505,43,7,Yearly,Debit Card,Yes,1,Yes
+11466,69,Male,South,36,332,480,2,Yearly,Credit Card,No,1,No
+11467,39,Male,North,13,733,318,6,Monthly,Debit Card,No,1,No
+11468,61,Male,South,12,1174,279,7,Monthly,UPI,No,3,No
+11469,41,Female,South,37,468,92,2,Monthly,UPI,Yes,1,No
+11470,34,Male,North,52,1635,215,1,Yearly,UPI,Yes,4,No
+11471,27,Female,East,71,872,373,7,Yearly,UPI,No,1,No
+11472,47,Male,West,2,1842,81,2,Yearly,Credit Card,No,5,No
+11473,63,Male,West,56,990,81,6,Yearly,Credit Card,No,2,No
+11474,40,Female,East,60,1970,446,0,Monthly,Debit Card,No,4,No
+11475,49,Female,North,23,217,32,5,Yearly,Debit Card,Yes,2,No
+11476,34,Male,East,40,1977,249,8,Monthly,Debit Card,Yes,4,No
+11477,67,Female,South,64,316,70,2,Yearly,UPI,Yes,0,Yes
+11478,68,Female,North,23,997,270,6,Monthly,Debit Card,No,5,No
+11479,34,Female,North,29,1367,386,5,Yearly,Credit Card,Yes,4,No
+11480,31,Female,North,51,1940,474,7,Yearly,Debit Card,No,5,No
+11481,26,Female,West,69,750,209,2,Monthly,Debit Card,No,4,Yes
+11482,57,Male,East,31,1128,62,2,Monthly,Credit Card,No,2,Yes
+11483,19,Male,North,50,1889,205,3,Yearly,Credit Card,No,2,No
+11484,62,Female,North,20,1911,229,2,Monthly,UPI,No,4,Yes
+11485,42,Male,North,55,952,146,8,Yearly,Credit Card,Yes,4,No
+11486,56,Male,East,2,621,385,3,Yearly,Credit Card,Yes,3,No
+11487,26,Female,West,25,1592,372,5,Monthly,Debit Card,Yes,5,No
+11488,39,Male,South,13,845,88,7,Yearly,Credit Card,No,5,Yes
+11489,60,Female,West,70,757,147,7,Yearly,UPI,Yes,5,Yes
+11490,63,Female,North,67,249,356,4,Monthly,Debit Card,No,5,Yes
+11491,21,Male,West,58,877,37,4,Yearly,UPI,Yes,0,Yes
+11492,43,Female,West,64,305,405,5,Yearly,Credit Card,No,0,No
+11493,46,Female,South,69,1439,156,9,Yearly,UPI,No,1,No
+11494,62,Female,East,59,857,162,6,Yearly,UPI,Yes,4,Yes
+11495,51,Female,East,60,1648,450,9,Monthly,Credit Card,No,4,Yes
+11496,40,Female,West,62,1295,145,6,Monthly,Credit Card,Yes,4,Yes
+11497,54,Male,West,16,1187,450,3,Monthly,Debit Card,Yes,4,No
+11498,28,Male,East,68,1041,255,5,Yearly,Debit Card,Yes,5,No
+11499,23,Female,East,15,1982,307,6,Monthly,Debit Card,No,5,No
+11500,35,Female,South,55,645,116,4,Monthly,Credit Card,No,0,No
+11501,38,Male,North,35,1409,148,4,Monthly,UPI,No,2,No
+11502,59,Female,West,55,269,454,1,Yearly,UPI,No,3,No
+11503,53,Male,East,14,349,213,6,Monthly,Debit Card,Yes,5,Yes
+11504,58,Female,West,49,1469,228,5,Monthly,Debit Card,No,5,No
+11505,55,Female,West,7,973,47,0,Yearly,Credit Card,Yes,5,Yes
+11506,51,Female,East,30,1761,268,3,Yearly,UPI,Yes,2,No
+11507,34,Female,South,49,1875,248,2,Yearly,Debit Card,No,2,Yes
+11508,54,Female,West,16,1322,7,2,Yearly,Credit Card,No,0,No
+11509,42,Female,South,51,1501,129,6,Yearly,Debit Card,Yes,5,Yes
+11510,55,Female,East,42,1786,272,9,Yearly,Credit Card,No,3,No
+11511,29,Male,North,17,1886,88,3,Monthly,UPI,Yes,4,No
+11512,40,Male,North,63,1143,20,7,Monthly,Credit Card,No,5,No
+11513,59,Male,West,45,654,338,8,Yearly,Debit Card,No,0,No
+11514,39,Female,East,7,1327,468,2,Yearly,Debit Card,Yes,0,No
+11515,38,Female,South,27,1145,63,4,Monthly,UPI,Yes,3,No
+11516,44,Female,West,10,800,181,3,Yearly,UPI,Yes,1,No
+11517,48,Female,East,34,852,67,9,Yearly,Debit Card,No,0,Yes
+11518,23,Female,East,36,924,450,5,Monthly,Debit Card,No,2,No
+11519,44,Female,South,25,432,495,9,Yearly,Debit Card,No,2,No
+11520,57,Female,West,6,1617,53,3,Yearly,UPI,Yes,4,No
+11521,51,Male,East,24,1724,311,7,Monthly,Debit Card,Yes,0,No
+11522,29,Female,East,18,1918,250,2,Monthly,UPI,No,4,No
+11523,62,Male,East,6,450,293,4,Monthly,Debit Card,Yes,0,No
+11524,24,Male,South,29,1744,290,0,Monthly,Credit Card,No,3,No
+11525,27,Female,West,25,278,447,5,Monthly,Credit Card,Yes,5,No
+11526,62,Female,West,55,1275,336,4,Yearly,Debit Card,No,0,Yes
+11527,34,Male,West,46,1097,19,7,Yearly,Credit Card,No,1,Yes
+11528,43,Male,West,24,1120,342,8,Yearly,UPI,No,2,No
+11529,38,Female,North,26,980,259,7,Yearly,Credit Card,Yes,3,No
+11530,45,Female,North,28,425,96,7,Yearly,Credit Card,Yes,5,No
+11531,63,Male,West,3,1274,283,2,Monthly,UPI,No,5,Yes
+11532,19,Female,South,38,1409,210,3,Yearly,Credit Card,No,2,No
+11533,60,Female,North,61,1257,98,3,Yearly,Credit Card,No,5,No
+11534,18,Female,East,51,1002,229,4,Yearly,Debit Card,No,4,No
+11535,68,Male,North,48,941,305,8,Yearly,UPI,No,3,No
+11536,53,Male,East,21,330,322,8,Yearly,UPI,No,1,No
+11537,68,Male,West,54,1222,467,9,Monthly,Debit Card,Yes,2,Yes
+11538,43,Female,North,56,831,203,0,Yearly,Debit Card,Yes,0,No
+11539,46,Female,South,59,1666,275,7,Yearly,Credit Card,Yes,0,No
+11540,38,Male,North,51,1037,238,0,Yearly,Credit Card,Yes,0,No
+11541,28,Male,North,20,958,50,1,Yearly,Credit Card,No,3,Yes
+11542,57,Male,North,59,1655,68,6,Yearly,Debit Card,No,1,No
+11543,28,Female,West,71,903,234,7,Yearly,UPI,No,5,Yes
+11544,53,Male,South,9,696,434,0,Monthly,Credit Card,Yes,1,No
+11545,66,Male,North,1,1626,444,2,Yearly,Debit Card,Yes,1,Yes
+11546,56,Female,South,29,522,253,6,Monthly,UPI,No,2,Yes
+11547,57,Female,West,63,1433,250,8,Monthly,Debit Card,Yes,3,Yes
+11548,52,Female,East,56,814,432,7,Yearly,Credit Card,Yes,0,Yes
+11549,51,Male,North,68,528,79,7,Yearly,Debit Card,No,2,Yes
+11550,64,Female,South,35,1595,161,8,Yearly,Debit Card,No,5,No
+11551,41,Female,South,3,1683,227,9,Monthly,Debit Card,No,1,Yes
+11552,39,Male,West,7,332,194,2,Yearly,Debit Card,Yes,0,No
+11553,22,Female,North,27,1034,477,7,Yearly,UPI,No,3,Yes
+11554,50,Male,East,1,850,56,0,Yearly,Credit Card,No,4,No
+11555,53,Male,South,71,320,442,7,Monthly,UPI,No,1,No
+11556,64,Female,North,44,805,92,6,Monthly,Debit Card,Yes,1,Yes
+11557,37,Female,East,41,1675,317,7,Yearly,Debit Card,Yes,1,No
+11558,36,Female,South,42,1164,343,0,Monthly,Credit Card,No,1,Yes
+11559,52,Female,South,33,328,70,5,Yearly,Credit Card,No,0,No
+11560,69,Female,East,50,1314,154,6,Monthly,UPI,Yes,3,No
+11561,60,Female,East,63,1827,24,4,Yearly,UPI,Yes,2,Yes
+11562,34,Male,West,37,1798,37,4,Monthly,Credit Card,No,0,No
+11563,62,Male,North,59,228,332,6,Yearly,UPI,Yes,3,Yes
+11564,60,Female,North,48,921,285,2,Yearly,Debit Card,No,2,No
+11565,51,Male,West,5,1747,50,5,Monthly,Debit Card,No,1,No
+11566,26,Female,South,48,532,77,6,Monthly,Credit Card,Yes,3,No
+11567,43,Male,East,3,1520,358,0,Monthly,UPI,No,1,No
+11568,19,Male,East,47,1353,317,1,Monthly,Debit Card,No,3,Yes
+11569,26,Male,East,62,1516,347,3,Monthly,Credit Card,Yes,5,Yes
+11570,26,Female,South,14,1396,137,7,Yearly,UPI,No,4,Yes
+11571,57,Male,East,63,1943,59,9,Yearly,Debit Card,Yes,1,No
+11572,34,Female,East,61,1143,65,5,Monthly,UPI,No,1,Yes
+11573,18,Male,West,31,1247,349,0,Yearly,UPI,No,1,No
+11574,42,Male,South,17,1322,12,9,Yearly,UPI,Yes,5,No
+11575,60,Male,North,24,1629,276,4,Monthly,Credit Card,Yes,0,Yes
+11576,57,Male,West,23,555,250,6,Yearly,Debit Card,Yes,2,No
+11577,59,Male,West,50,338,180,5,Yearly,Credit Card,Yes,1,No
+11578,42,Female,North,70,1726,497,8,Monthly,Debit Card,Yes,1,No
+11579,56,Female,West,27,1397,120,7,Monthly,Debit Card,Yes,0,No
+11580,52,Male,South,15,228,321,3,Yearly,Credit Card,No,0,No
+11581,20,Male,East,50,1130,275,4,Monthly,Credit Card,Yes,4,No
+11582,67,Male,South,36,695,197,6,Yearly,Debit Card,No,3,No
+11583,54,Male,North,8,1213,154,7,Monthly,Debit Card,Yes,1,No
+11584,61,Female,North,3,854,135,4,Monthly,Debit Card,No,3,Yes
+11585,61,Male,West,62,1027,106,8,Monthly,UPI,No,0,No
+11586,68,Female,South,47,550,314,9,Monthly,Debit Card,Yes,0,Yes
+11587,47,Male,South,61,753,274,3,Yearly,Credit Card,No,4,Yes
+11588,55,Female,North,32,498,296,3,Monthly,Credit Card,No,2,No
+11589,51,Male,South,13,1943,214,7,Monthly,Credit Card,No,5,No
+11590,29,Male,North,1,1415,499,0,Yearly,Debit Card,Yes,5,No
+11591,36,Female,South,34,1895,365,7,Yearly,Debit Card,Yes,5,Yes
+11592,54,Male,South,62,263,342,4,Yearly,UPI,No,0,No
+11593,61,Male,South,71,954,71,0,Yearly,UPI,Yes,1,No
+11594,66,Male,North,31,969,14,3,Monthly,Credit Card,Yes,4,Yes
+11595,34,Female,West,64,1887,53,1,Yearly,UPI,No,2,No
+11596,27,Male,South,25,1438,491,3,Monthly,UPI,No,5,No
+11597,66,Male,North,38,1033,115,7,Yearly,Credit Card,Yes,4,No
+11598,64,Female,North,14,365,325,4,Monthly,Debit Card,Yes,0,Yes
+11599,29,Female,South,8,1766,223,0,Yearly,UPI,Yes,5,Yes
+11600,33,Female,South,54,1455,61,6,Monthly,Debit Card,No,2,No
+11601,41,Male,West,2,1764,287,0,Monthly,Credit Card,Yes,3,No
+11602,36,Male,North,56,1418,463,8,Yearly,Credit Card,Yes,2,No
+11603,25,Male,North,61,705,117,2,Monthly,UPI,Yes,1,Yes
+11604,48,Female,East,22,1557,137,2,Monthly,Credit Card,No,5,No
+11605,38,Male,North,35,1991,75,5,Monthly,Credit Card,No,5,No
+11606,34,Male,West,16,992,87,9,Monthly,Credit Card,No,3,Yes
+11607,40,Female,East,50,1527,61,5,Yearly,UPI,Yes,3,No
+11608,54,Female,East,43,1032,380,5,Monthly,UPI,Yes,5,No
+11609,33,Female,East,17,1660,353,0,Monthly,UPI,No,1,Yes
+11610,23,Female,South,58,1546,275,4,Yearly,Credit Card,Yes,3,Yes
+11611,25,Female,South,2,1725,487,5,Yearly,Debit Card,Yes,0,No
+11612,42,Male,North,4,1057,115,7,Yearly,Credit Card,Yes,5,No
+11613,35,Female,East,39,1616,361,0,Monthly,UPI,No,2,No
+11614,42,Male,West,6,1005,379,4,Monthly,Debit Card,Yes,2,No
+11615,29,Male,South,69,1822,80,2,Yearly,Debit Card,Yes,1,Yes
+11616,32,Female,West,69,1372,162,1,Monthly,UPI,No,0,No
+11617,43,Female,West,20,960,24,7,Yearly,Debit Card,Yes,3,No
+11618,58,Female,South,64,1032,425,6,Monthly,Debit Card,No,5,Yes
+11619,62,Male,South,16,1628,135,9,Yearly,UPI,Yes,2,No
+11620,43,Female,South,51,482,333,6,Monthly,Debit Card,No,2,Yes
+11621,64,Female,South,37,1585,126,4,Yearly,Debit Card,No,2,Yes
+11622,49,Female,East,69,578,45,8,Monthly,UPI,Yes,2,Yes
+11623,27,Female,East,42,397,171,4,Yearly,Debit Card,Yes,4,Yes
+11624,33,Female,East,57,1214,414,1,Monthly,Debit Card,No,1,No
+11625,24,Male,East,66,1223,134,2,Monthly,Debit Card,Yes,3,No
+11626,34,Male,North,9,755,27,3,Monthly,Debit Card,No,5,No
+11627,40,Male,East,64,555,283,4,Yearly,UPI,Yes,5,No
+11628,43,Female,South,22,1763,255,2,Monthly,Credit Card,Yes,5,No
+11629,38,Female,West,34,1652,473,6,Monthly,Credit Card,Yes,3,No
+11630,39,Female,East,55,1240,404,4,Monthly,Debit Card,Yes,1,No
+11631,24,Male,North,29,838,13,4,Yearly,UPI,No,0,No
+11632,31,Female,South,38,578,17,5,Monthly,UPI,No,1,No
+11633,32,Female,West,18,879,416,6,Yearly,Debit Card,Yes,2,No
+11634,24,Female,West,71,705,415,9,Monthly,Credit Card,Yes,2,Yes
+11635,26,Male,East,65,1979,311,9,Yearly,Debit Card,Yes,1,No
+11636,68,Female,West,1,1098,324,7,Yearly,UPI,Yes,1,No
+11637,65,Male,East,4,275,56,8,Monthly,UPI,Yes,3,No
+11638,25,Female,East,4,430,213,3,Yearly,Credit Card,No,3,Yes
+11639,67,Male,South,27,1939,42,4,Yearly,UPI,No,4,No
+11640,40,Male,South,43,1161,104,4,Monthly,UPI,Yes,5,No
+11641,46,Male,North,59,1471,197,7,Yearly,UPI,No,4,Yes
+11642,35,Female,South,32,501,406,8,Yearly,Credit Card,No,5,No
+11643,48,Female,South,33,925,195,6,Yearly,UPI,Yes,2,Yes
+11644,47,Male,East,28,414,55,4,Yearly,Debit Card,No,4,No
+11645,69,Male,South,55,1381,397,2,Monthly,Credit Card,No,4,No
+11646,56,Female,East,60,268,145,0,Yearly,Debit Card,No,0,No
+11647,52,Female,East,70,592,172,8,Yearly,Debit Card,No,1,No
+11648,35,Male,South,62,1308,315,4,Monthly,Credit Card,Yes,3,No
+11649,59,Female,North,34,466,113,8,Monthly,Debit Card,No,4,Yes
+11650,56,Female,North,56,1292,211,9,Yearly,Credit Card,No,3,Yes
+11651,34,Female,West,13,810,431,3,Monthly,Debit Card,No,5,Yes
+11652,31,Female,West,56,1570,304,4,Monthly,Credit Card,Yes,4,Yes
+11653,48,Male,South,18,1208,114,3,Monthly,UPI,No,5,No
+11654,41,Female,North,54,1161,200,1,Monthly,UPI,No,4,No
+11655,52,Female,East,43,927,421,0,Monthly,Debit Card,No,2,Yes
+11656,61,Male,West,39,872,156,7,Monthly,UPI,Yes,0,Yes
+11657,62,Male,East,61,622,424,3,Monthly,Credit Card,Yes,5,No
+11658,51,Female,West,42,1829,247,4,Monthly,Debit Card,Yes,1,No
+11659,20,Female,South,18,1397,132,5,Monthly,UPI,Yes,1,No
+11660,54,Female,North,23,1900,109,7,Yearly,UPI,Yes,2,No
+11661,60,Female,West,54,314,14,7,Yearly,Debit Card,No,2,No
+11662,57,Male,North,30,419,360,6,Yearly,UPI,Yes,1,Yes
+11663,43,Male,East,58,230,152,3,Yearly,UPI,No,5,No
+11664,40,Male,South,68,1746,493,5,Yearly,Debit Card,Yes,1,Yes
+11665,61,Female,North,67,1566,369,3,Monthly,UPI,Yes,0,Yes
+11666,56,Female,South,71,1600,368,6,Monthly,UPI,Yes,4,Yes
+11667,32,Female,North,18,1353,463,0,Yearly,UPI,No,0,No
+11668,66,Female,East,7,816,144,4,Yearly,UPI,No,1,No
+11669,21,Male,East,40,738,194,9,Monthly,Debit Card,No,4,Yes
+11670,46,Male,South,70,938,406,9,Yearly,Credit Card,Yes,1,No
+11671,39,Female,East,65,1225,98,3,Monthly,Credit Card,Yes,0,No
+11672,42,Male,West,68,1070,496,6,Yearly,UPI,Yes,0,No
+11673,30,Female,North,49,300,233,8,Monthly,UPI,Yes,5,Yes
+11674,35,Female,East,52,1756,67,4,Yearly,Credit Card,Yes,5,No
+11675,50,Male,West,29,1281,344,3,Monthly,UPI,Yes,0,No
+11676,33,Female,South,21,1612,29,8,Yearly,Credit Card,No,4,Yes
+11677,62,Female,West,9,891,272,4,Yearly,Debit Card,No,5,Yes
+11678,59,Male,South,47,1140,409,8,Monthly,Debit Card,Yes,5,Yes
+11679,61,Female,South,42,540,285,7,Monthly,Debit Card,No,3,Yes
+11680,19,Female,North,51,1060,15,3,Yearly,Debit Card,No,3,No
+11681,52,Male,North,56,1243,324,6,Yearly,Debit Card,No,5,No
+11682,59,Female,West,51,1478,205,4,Monthly,Debit Card,Yes,1,No
+11683,51,Male,North,70,1540,130,9,Monthly,Credit Card,Yes,4,Yes
+11684,47,Female,North,20,237,310,3,Monthly,UPI,Yes,2,No
+11685,30,Male,North,27,859,194,4,Yearly,Credit Card,Yes,5,No
+11686,30,Male,West,38,1760,93,4,Yearly,Debit Card,No,3,No
+11687,35,Male,East,65,1609,359,8,Monthly,UPI,Yes,4,No
+11688,49,Female,North,54,1856,120,8,Yearly,UPI,Yes,4,Yes
+11689,49,Male,North,24,1127,356,5,Yearly,Debit Card,Yes,3,No
+11690,52,Male,West,47,1249,181,3,Monthly,Debit Card,No,4,No
+11691,56,Male,East,71,653,18,1,Yearly,Debit Card,No,4,No
+11692,63,Male,North,63,1904,261,2,Monthly,Debit Card,No,3,No
+11693,69,Male,South,57,1546,213,1,Monthly,Debit Card,No,0,Yes
+11694,46,Female,West,55,936,285,4,Yearly,Debit Card,No,5,Yes
+11695,66,Female,North,60,1736,447,5,Yearly,UPI,Yes,1,No
+11696,46,Female,North,62,1018,332,4,Monthly,Debit Card,No,2,No
+11697,61,Female,South,30,972,329,1,Monthly,Debit Card,No,1,No
+11698,33,Female,South,22,212,393,4,Monthly,UPI,Yes,0,Yes
+11699,61,Female,West,29,1114,109,8,Yearly,Credit Card,Yes,0,No
+11700,64,Female,West,41,1783,487,3,Monthly,Debit Card,Yes,4,No
+11701,27,Male,South,42,1120,151,9,Monthly,UPI,No,1,No
+11702,47,Female,West,65,1024,283,1,Monthly,UPI,Yes,0,Yes
+11703,42,Male,South,31,570,13,2,Monthly,Credit Card,No,1,Yes
+11704,56,Male,North,30,1514,122,2,Yearly,Debit Card,Yes,0,No
+11705,37,Female,South,18,531,98,8,Yearly,Debit Card,No,2,No
+11706,22,Male,South,17,1829,438,3,Monthly,Debit Card,No,0,No
+11707,18,Male,East,38,460,148,0,Yearly,UPI,No,1,No
+11708,47,Male,South,14,1428,293,0,Yearly,Debit Card,No,4,No
+11709,66,Male,South,56,896,390,6,Yearly,Debit Card,Yes,1,Yes
+11710,20,Female,East,22,886,18,6,Monthly,Debit Card,Yes,3,Yes
+11711,62,Female,West,67,1149,498,1,Yearly,Debit Card,No,1,Yes
+11712,31,Female,East,56,586,261,8,Yearly,Credit Card,Yes,2,No
+11713,47,Female,North,19,1020,350,8,Monthly,Credit Card,No,5,No
+11714,67,Female,East,57,667,190,4,Monthly,Credit Card,Yes,2,No
+11715,21,Female,North,44,1638,349,2,Yearly,Debit Card,Yes,2,Yes
+11716,35,Female,West,35,268,404,2,Yearly,Debit Card,No,0,No
+11717,54,Female,East,1,1695,211,2,Monthly,UPI,No,2,No
+11718,42,Female,East,52,1327,350,5,Monthly,UPI,Yes,1,No
+11719,65,Female,West,70,1981,435,3,Monthly,UPI,No,5,Yes
+11720,18,Male,North,37,1384,176,7,Monthly,Debit Card,Yes,4,No
+11721,63,Female,East,65,399,468,4,Yearly,Credit Card,Yes,2,No
+11722,32,Male,North,51,415,274,0,Monthly,Credit Card,Yes,1,No
+11723,26,Male,East,1,411,225,8,Yearly,Credit Card,No,0,No
+11724,32,Male,South,21,707,156,0,Yearly,Debit Card,No,0,Yes
+11725,66,Male,East,53,215,115,5,Yearly,Credit Card,Yes,4,No
+11726,41,Female,West,16,1721,187,0,Monthly,UPI,No,4,No
+11727,21,Male,West,61,1083,403,2,Monthly,UPI,No,1,No
+11728,29,Female,North,54,531,343,9,Yearly,Credit Card,Yes,4,No
+11729,54,Female,East,40,916,76,4,Yearly,UPI,No,4,Yes
+11730,54,Male,North,26,750,422,9,Yearly,Credit Card,No,0,Yes
+11731,60,Female,North,65,1824,390,6,Yearly,Credit Card,Yes,1,No
+11732,23,Male,South,64,1141,287,9,Yearly,UPI,No,5,Yes
+11733,56,Male,South,43,455,78,7,Monthly,UPI,Yes,4,No
+11734,63,Female,West,17,1191,359,8,Monthly,UPI,No,1,Yes
+11735,41,Female,North,59,1989,219,5,Monthly,UPI,No,2,Yes
+11736,28,Male,West,23,927,332,8,Yearly,Credit Card,Yes,0,No
+11737,30,Female,East,7,1079,480,7,Yearly,UPI,Yes,5,Yes
+11738,51,Female,North,44,1014,27,8,Monthly,UPI,No,0,No
+11739,42,Female,North,53,1395,72,9,Monthly,Debit Card,Yes,0,No
+11740,24,Male,East,71,848,402,3,Yearly,UPI,Yes,3,No
+11741,69,Male,East,34,1199,451,8,Monthly,UPI,No,1,No
+11742,21,Female,West,46,1721,377,6,Monthly,Credit Card,Yes,2,Yes
+11743,25,Female,West,68,670,366,4,Monthly,Credit Card,No,4,No
+11744,37,Female,East,16,1607,97,4,Yearly,Debit Card,No,2,No
+11745,46,Female,West,71,889,325,0,Yearly,UPI,Yes,1,No
+11746,68,Female,East,19,1812,328,1,Monthly,UPI,No,0,No
+11747,62,Male,North,2,899,388,9,Yearly,UPI,Yes,3,No
+11748,63,Female,North,10,706,67,2,Monthly,UPI,No,1,No
+11749,27,Male,South,50,1191,228,7,Monthly,UPI,Yes,5,No
+11750,60,Female,North,12,1209,229,5,Yearly,UPI,Yes,5,Yes
+11751,51,Male,East,70,1750,373,9,Yearly,Debit Card,No,1,Yes
+11752,43,Female,West,22,1003,350,4,Yearly,UPI,Yes,4,No
+11753,58,Male,South,32,1030,341,0,Monthly,UPI,Yes,2,Yes
+11754,66,Female,West,1,1548,107,8,Monthly,UPI,Yes,2,Yes
+11755,20,Male,East,54,413,219,2,Monthly,Debit Card,No,4,Yes
+11756,23,Male,North,58,1431,196,2,Yearly,UPI,No,3,No
+11757,22,Male,South,70,368,164,1,Monthly,Debit Card,Yes,0,No
+11758,22,Male,East,18,1553,376,3,Monthly,Credit Card,Yes,0,No
+11759,64,Male,South,6,1503,211,1,Monthly,UPI,No,5,No
+11760,40,Male,South,45,1177,273,8,Monthly,Debit Card,No,3,No
+11761,66,Female,North,23,1528,198,9,Yearly,Credit Card,No,4,No
+11762,26,Male,East,23,345,384,6,Yearly,Debit Card,Yes,1,No
+11763,52,Female,West,26,1998,407,7,Yearly,Debit Card,No,2,No
+11764,37,Female,South,7,715,156,2,Monthly,Credit Card,Yes,1,No
+11765,66,Female,South,44,1313,241,5,Monthly,UPI,No,2,No
+11766,59,Female,West,27,652,92,9,Monthly,UPI,Yes,1,No
+11767,52,Female,East,26,259,15,5,Yearly,Debit Card,No,4,No
+11768,67,Male,South,36,1534,191,0,Yearly,Credit Card,Yes,4,No
+11769,35,Male,South,55,727,218,5,Yearly,UPI,No,3,No
+11770,34,Male,South,64,1450,19,2,Yearly,Debit Card,No,1,No
+11771,41,Female,East,57,1223,270,2,Yearly,Credit Card,Yes,1,No
+11772,20,Male,East,69,673,301,2,Monthly,Debit Card,No,3,No
+11773,49,Male,West,61,1764,415,9,Yearly,Credit Card,No,3,No
+11774,52,Male,East,2,1886,448,9,Yearly,UPI,No,4,No
+11775,55,Male,East,55,956,77,7,Yearly,UPI,No,4,No
+11776,30,Male,North,38,981,56,4,Monthly,Debit Card,Yes,5,No
+11777,64,Female,West,29,1302,132,3,Yearly,UPI,Yes,1,No
+11778,42,Male,South,26,632,32,8,Yearly,UPI,No,4,No
+11779,26,Female,East,35,1376,69,8,Yearly,Credit Card,Yes,4,No
+11780,21,Female,South,67,600,21,0,Monthly,UPI,Yes,1,No
+11781,31,Female,South,29,1502,355,1,Monthly,Credit Card,Yes,3,No
+11782,54,Female,North,34,256,432,7,Yearly,Credit Card,Yes,1,Yes
+11783,51,Female,East,41,1202,142,4,Yearly,Debit Card,Yes,0,No
+11784,28,Male,West,41,385,323,6,Yearly,Credit Card,No,1,No
+11785,58,Male,East,23,597,233,0,Yearly,UPI,Yes,0,No
+11786,20,Male,South,71,804,258,9,Monthly,Credit Card,No,1,No
+11787,45,Female,West,3,987,481,4,Yearly,Credit Card,Yes,0,Yes
+11788,46,Male,East,58,357,214,2,Monthly,Debit Card,No,0,No
+11789,26,Male,South,32,1916,435,9,Yearly,UPI,No,1,No
+11790,20,Female,South,31,1582,298,1,Monthly,UPI,No,5,Yes
+11791,42,Female,North,43,1663,235,1,Monthly,UPI,Yes,4,No
+11792,51,Female,North,7,788,245,8,Yearly,Credit Card,Yes,2,No
+11793,29,Female,North,1,665,74,3,Monthly,UPI,No,4,No
+11794,59,Male,South,61,1886,108,3,Yearly,UPI,No,0,Yes
+11795,26,Female,East,14,645,208,6,Monthly,Credit Card,Yes,1,No
+11796,32,Female,North,52,1973,57,9,Monthly,Debit Card,Yes,1,No
+11797,57,Male,East,6,1000,466,9,Yearly,Debit Card,No,1,Yes
+11798,42,Male,North,10,1966,432,1,Yearly,Credit Card,Yes,1,Yes
+11799,22,Female,West,71,1711,379,2,Monthly,Debit Card,Yes,5,Yes
+11800,28,Male,West,30,1753,334,2,Monthly,Debit Card,Yes,2,No
+11801,51,Female,North,21,1296,58,5,Yearly,Debit Card,Yes,3,Yes
+11802,41,Female,South,60,1128,280,2,Yearly,UPI,Yes,0,Yes
+11803,32,Male,North,63,1924,339,4,Yearly,Debit Card,Yes,2,No
+11804,55,Male,North,42,216,35,3,Monthly,UPI,No,4,No
+11805,25,Female,South,51,1754,139,2,Yearly,Debit Card,No,3,No
+11806,22,Female,West,64,930,62,7,Yearly,UPI,No,3,No
+11807,65,Female,East,56,525,109,9,Monthly,Credit Card,No,1,Yes
+11808,43,Male,North,41,1194,270,2,Yearly,Credit Card,No,2,No
+11809,35,Female,South,32,1855,14,5,Yearly,Debit Card,No,4,Yes
+11810,23,Female,North,15,812,257,6,Yearly,UPI,Yes,1,No
+11811,54,Female,South,62,745,299,6,Yearly,Credit Card,Yes,1,No
+11812,65,Female,East,27,795,160,1,Monthly,Credit Card,No,5,Yes
+11813,30,Female,East,28,1120,162,2,Yearly,Credit Card,No,0,No
+11814,45,Male,West,64,1931,41,9,Yearly,Credit Card,No,3,No
+11815,22,Female,South,59,1041,123,9,Yearly,Debit Card,Yes,4,Yes
+11816,30,Female,South,58,1425,71,3,Yearly,UPI,Yes,3,No
+11817,34,Female,West,2,543,246,6,Yearly,Credit Card,Yes,2,No
+11818,67,Female,West,36,1746,303,1,Yearly,Debit Card,Yes,0,No
+11819,57,Male,South,71,1058,467,2,Monthly,Credit Card,No,1,No
+11820,62,Male,West,13,1623,217,6,Monthly,Credit Card,No,0,No
+11821,49,Male,East,15,1441,312,6,Monthly,Credit Card,No,1,Yes
+11822,46,Female,North,60,644,105,9,Yearly,Credit Card,No,0,Yes
+11823,68,Female,East,22,1988,60,2,Yearly,Debit Card,Yes,1,No
+11824,20,Male,West,63,421,336,0,Yearly,UPI,Yes,3,Yes
+11825,57,Male,South,25,1606,328,2,Monthly,Debit Card,No,3,No
+11826,51,Male,South,48,791,243,4,Yearly,Debit Card,Yes,3,No
+11827,57,Female,East,43,1230,397,6,Monthly,Debit Card,Yes,3,Yes
+11828,44,Female,South,38,1495,235,3,Yearly,Credit Card,Yes,0,Yes
+11829,30,Male,West,41,1962,366,0,Yearly,UPI,Yes,1,No
+11830,62,Male,East,45,1217,385,5,Monthly,Credit Card,No,3,No
+11831,50,Male,South,40,215,96,1,Monthly,Debit Card,Yes,0,No
+11832,23,Female,North,17,1647,283,2,Monthly,Credit Card,No,1,No
+11833,41,Female,North,57,723,451,3,Monthly,UPI,Yes,0,Yes
+11834,36,Female,West,2,1002,113,5,Monthly,UPI,Yes,5,No
+11835,33,Male,South,62,1976,321,5,Monthly,Credit Card,No,3,Yes
+11836,57,Male,West,9,220,172,6,Yearly,Debit Card,No,2,No
+11837,45,Female,East,68,1913,304,4,Monthly,Credit Card,Yes,0,No
+11838,50,Male,North,17,427,474,6,Yearly,Debit Card,Yes,3,No
+11839,65,Female,East,50,1207,412,1,Yearly,UPI,No,4,No
+11840,58,Male,South,40,1511,439,0,Yearly,Credit Card,Yes,1,No
+11841,30,Male,West,58,1008,446,9,Yearly,UPI,Yes,5,No
+11842,60,Male,West,21,1357,222,7,Yearly,Debit Card,No,3,No
+11843,62,Male,West,18,1506,226,0,Monthly,Debit Card,Yes,4,No
+11844,42,Female,East,55,603,165,1,Monthly,Credit Card,Yes,0,No
+11845,59,Male,North,29,1888,20,9,Monthly,Credit Card,Yes,0,No
+11846,53,Female,East,24,1289,282,5,Yearly,Credit Card,Yes,4,Yes
+11847,44,Female,East,17,1872,61,0,Monthly,UPI,Yes,5,Yes
+11848,55,Female,South,18,1827,66,9,Yearly,Debit Card,No,4,Yes
+11849,24,Male,South,42,636,367,2,Yearly,Debit Card,Yes,1,No
+11850,22,Female,South,45,1028,470,6,Yearly,UPI,No,0,Yes
+11851,60,Female,North,17,1133,331,7,Yearly,Credit Card,No,4,No
+11852,62,Female,North,14,458,246,3,Monthly,Credit Card,Yes,2,No
+11853,68,Male,South,49,302,94,2,Monthly,UPI,No,2,Yes
+11854,48,Male,South,29,1192,76,0,Monthly,Debit Card,Yes,4,No
+11855,40,Female,North,4,1790,330,8,Monthly,Debit Card,No,1,Yes
+11856,59,Male,West,20,968,34,9,Monthly,Debit Card,No,0,No
+11857,27,Female,North,47,1324,363,5,Yearly,Debit Card,No,2,No
+11858,49,Female,North,9,1421,411,5,Monthly,UPI,Yes,4,No
+11859,60,Male,North,27,1012,292,8,Yearly,Debit Card,No,4,Yes
+11860,47,Female,South,15,425,90,0,Yearly,UPI,No,3,No
+11861,56,Male,West,19,1142,238,5,Yearly,Credit Card,No,4,No
+11862,48,Male,North,52,662,239,4,Monthly,UPI,Yes,1,No
+11863,35,Female,South,26,436,317,5,Yearly,Debit Card,Yes,2,No
+11864,53,Male,East,26,1249,369,7,Yearly,Credit Card,No,3,Yes
+11865,19,Male,East,26,1344,269,4,Monthly,UPI,No,2,No
+11866,31,Female,North,46,705,291,1,Yearly,UPI,No,2,No
+11867,30,Female,East,49,1405,331,1,Yearly,UPI,No,1,Yes
+11868,46,Male,West,53,1934,397,9,Yearly,Credit Card,Yes,4,No
+11869,29,Male,East,3,1013,273,4,Monthly,UPI,Yes,1,No
+11870,56,Female,East,66,966,190,2,Yearly,Debit Card,Yes,4,No
+11871,19,Male,West,42,833,135,9,Yearly,Credit Card,No,3,Yes
+11872,49,Male,North,19,1766,295,2,Monthly,Credit Card,Yes,1,Yes
+11873,30,Male,North,17,1538,485,7,Monthly,UPI,No,1,No
+11874,63,Male,West,33,1190,281,6,Yearly,Debit Card,No,5,No
+11875,44,Male,West,49,817,324,0,Monthly,Credit Card,No,0,Yes
+11876,66,Male,West,56,1959,355,4,Monthly,UPI,Yes,1,No
+11877,58,Male,East,63,472,184,8,Monthly,Debit Card,No,5,Yes
+11878,34,Female,West,3,431,294,3,Monthly,UPI,Yes,0,No
+11879,57,Female,South,49,1643,484,0,Monthly,UPI,No,4,No
+11880,48,Female,East,55,967,381,7,Monthly,Credit Card,Yes,4,No
+11881,51,Female,North,26,1665,167,4,Monthly,Credit Card,No,4,No
+11882,41,Female,North,52,695,275,1,Yearly,UPI,Yes,5,No
+11883,62,Male,North,7,1247,380,0,Monthly,Credit Card,No,5,No
+11884,52,Male,East,46,1332,100,2,Monthly,Credit Card,Yes,0,No
+11885,65,Male,South,46,1926,266,8,Monthly,Debit Card,No,4,No
+11886,23,Male,West,16,701,369,0,Yearly,Debit Card,No,2,Yes
+11887,36,Female,West,24,224,473,3,Monthly,UPI,No,1,No
+11888,47,Male,North,61,1410,357,7,Monthly,UPI,Yes,5,Yes
+11889,24,Male,North,54,487,292,7,Yearly,UPI,No,5,No
+11890,27,Female,East,62,1851,440,9,Monthly,UPI,No,5,Yes
+11891,58,Male,South,1,537,87,7,Yearly,Debit Card,No,0,No
+11892,49,Male,West,49,1260,229,9,Yearly,Credit Card,Yes,4,Yes
+11893,51,Female,East,25,336,416,7,Monthly,Debit Card,No,2,No
+11894,45,Male,West,10,707,227,3,Yearly,UPI,No,1,No
+11895,32,Male,North,16,426,473,7,Monthly,UPI,Yes,1,No
+11896,47,Male,West,58,519,122,8,Monthly,Debit Card,No,4,No
+11897,54,Male,South,29,1115,486,6,Yearly,Debit Card,Yes,2,No
+11898,46,Male,South,6,1405,196,1,Yearly,UPI,No,0,No
+11899,39,Female,North,16,285,83,8,Monthly,Credit Card,Yes,5,No
+11900,21,Female,South,20,1690,82,7,Monthly,UPI,Yes,5,No
+11901,37,Female,South,71,1125,151,4,Yearly,Debit Card,Yes,4,Yes
+11902,49,Female,East,43,252,111,2,Monthly,UPI,No,1,No
+11903,53,Female,West,26,1059,386,6,Monthly,UPI,No,5,No
+11904,67,Female,North,71,1066,275,1,Monthly,Credit Card,Yes,1,No
+11905,21,Male,North,33,1458,394,2,Yearly,UPI,No,1,No
+11906,44,Female,North,26,632,248,8,Monthly,UPI,No,4,No
+11907,34,Female,North,45,1719,77,3,Monthly,UPI,Yes,3,Yes
+11908,29,Male,North,63,1198,361,3,Monthly,Debit Card,Yes,3,No
+11909,39,Male,South,67,299,472,2,Yearly,Debit Card,Yes,3,No
+11910,34,Female,East,52,1189,358,4,Yearly,Credit Card,Yes,2,No
+11911,27,Male,North,68,798,426,2,Yearly,UPI,No,4,No
+11912,18,Female,East,26,602,30,8,Monthly,Debit Card,No,1,Yes
+11913,39,Male,East,2,595,214,2,Yearly,Credit Card,No,5,No
+11914,43,Female,South,14,1750,96,1,Monthly,UPI,No,2,Yes
+11915,35,Male,North,30,614,129,4,Yearly,Credit Card,No,3,No
+11916,67,Male,South,49,1138,439,5,Monthly,Credit Card,No,0,No
+11917,31,Female,North,12,1836,77,0,Yearly,Credit Card,Yes,2,No
+11918,64,Female,South,44,876,484,5,Monthly,Credit Card,No,2,No
+11919,46,Female,East,33,662,127,9,Monthly,Credit Card,No,4,No
+11920,29,Female,North,13,740,313,2,Yearly,Credit Card,No,5,Yes
+11921,53,Female,West,26,1849,188,3,Monthly,Credit Card,Yes,2,No
+11922,52,Male,East,21,1842,191,5,Yearly,UPI,Yes,5,Yes
+11923,69,Female,West,28,1587,202,7,Yearly,UPI,No,4,No
+11924,29,Female,East,48,1353,82,8,Monthly,Credit Card,Yes,0,Yes
+11925,24,Male,South,40,283,352,5,Monthly,UPI,Yes,1,No
+11926,46,Male,North,66,470,190,6,Yearly,Credit Card,No,1,Yes
+11927,28,Female,East,23,443,348,4,Yearly,UPI,No,3,No
+11928,50,Male,South,48,587,257,8,Yearly,Debit Card,No,3,No
+11929,23,Male,North,2,413,17,3,Monthly,Credit Card,Yes,0,No
+11930,64,Female,North,20,1017,303,9,Yearly,Debit Card,Yes,1,No
+11931,32,Male,East,59,1389,80,5,Monthly,Credit Card,No,3,No
+11932,49,Male,North,46,258,55,4,Monthly,Credit Card,Yes,5,No
+11933,68,Female,East,3,1825,279,0,Yearly,Debit Card,Yes,2,No
+11934,28,Female,North,55,1082,153,4,Yearly,Debit Card,Yes,4,No
+11935,40,Male,West,12,1042,223,4,Monthly,Debit Card,No,3,No
+11936,43,Male,South,40,1123,126,8,Monthly,Credit Card,No,0,Yes
+11937,51,Female,West,66,1727,215,0,Monthly,Debit Card,No,1,No
+11938,63,Male,East,16,1929,284,4,Monthly,Debit Card,No,0,No
+11939,51,Male,West,34,322,30,6,Yearly,UPI,No,4,Yes
+11940,46,Male,East,44,1871,177,5,Monthly,UPI,Yes,4,No
+11941,21,Female,North,6,1636,160,5,Yearly,Debit Card,Yes,0,No
+11942,34,Male,North,64,1362,242,6,Yearly,Debit Card,Yes,3,Yes
+11943,52,Male,East,22,1452,380,5,Yearly,Debit Card,Yes,3,No
+11944,30,Female,West,18,1497,86,4,Monthly,Debit Card,Yes,1,No
+11945,58,Male,North,12,638,496,9,Monthly,UPI,Yes,5,Yes
+11946,56,Male,South,52,1221,360,4,Yearly,Credit Card,No,1,No
+11947,32,Female,North,51,761,494,8,Yearly,Debit Card,No,2,No
+11948,46,Female,South,71,317,417,7,Yearly,Debit Card,Yes,5,Yes
+11949,46,Female,West,48,1937,277,9,Yearly,UPI,No,2,No
+11950,28,Female,South,19,1104,72,3,Monthly,Debit Card,Yes,1,No
+11951,69,Male,South,6,1706,48,3,Yearly,Debit Card,Yes,5,No
+11952,49,Male,South,27,594,497,9,Monthly,UPI,No,5,No
+11953,19,Female,South,53,1926,65,4,Monthly,Debit Card,No,2,No
+11954,64,Female,North,48,1075,127,2,Monthly,Debit Card,Yes,0,No
+11955,31,Male,South,7,1683,353,7,Monthly,UPI,No,3,Yes
+11956,37,Female,North,59,1916,200,6,Yearly,Credit Card,Yes,5,No
+11957,39,Male,South,69,1134,334,4,Monthly,Debit Card,Yes,5,No
+11958,28,Female,East,11,1301,413,9,Yearly,Debit Card,Yes,2,Yes
+11959,44,Male,West,15,1151,483,2,Monthly,Credit Card,Yes,5,No
+11960,20,Female,South,64,1635,327,4,Yearly,UPI,Yes,2,Yes
+11961,34,Female,East,3,274,115,2,Yearly,Credit Card,No,0,No
+11962,61,Male,South,69,494,262,9,Yearly,Debit Card,Yes,5,No
+11963,45,Female,South,23,220,93,4,Yearly,Credit Card,No,4,No
+11964,46,Male,South,53,1394,437,0,Yearly,UPI,Yes,1,Yes
+11965,38,Male,East,37,1238,202,5,Monthly,Debit Card,No,0,No
+11966,64,Male,West,9,1434,286,9,Yearly,UPI,Yes,4,Yes
+11967,33,Male,East,15,759,204,3,Monthly,UPI,No,0,No
+11968,54,Male,West,3,1309,103,3,Yearly,Credit Card,Yes,3,No
+11969,37,Female,South,70,1372,31,7,Monthly,Credit Card,Yes,0,No
+11970,23,Female,North,17,1923,93,1,Monthly,UPI,No,0,No
+11971,36,Male,South,26,571,150,3,Monthly,UPI,No,3,No
+11972,22,Female,West,21,1703,186,1,Yearly,Debit Card,No,5,Yes
+11973,20,Male,East,21,1017,261,0,Monthly,UPI,No,1,No
+11974,18,Female,South,11,1374,193,9,Yearly,UPI,No,4,No
+11975,55,Female,East,38,1364,244,2,Yearly,Credit Card,No,2,No
+11976,32,Female,East,35,1292,363,7,Monthly,UPI,Yes,1,Yes
+11977,51,Female,East,14,1483,391,5,Monthly,UPI,Yes,0,No
+11978,52,Male,South,14,1045,200,6,Yearly,Credit Card,Yes,2,No
+11979,66,Male,East,10,720,301,1,Yearly,Debit Card,No,3,No
+11980,42,Female,East,12,1856,169,5,Yearly,Credit Card,No,1,No
+11981,41,Female,South,38,570,311,7,Yearly,Credit Card,No,5,No
+11982,29,Male,East,34,1642,275,7,Yearly,UPI,Yes,4,Yes
+11983,35,Female,South,41,300,12,3,Yearly,UPI,No,1,Yes
+11984,32,Male,West,10,860,42,5,Monthly,Debit Card,Yes,1,No
+11985,61,Male,West,17,1881,118,4,Yearly,UPI,No,5,No
+11986,33,Male,West,17,1167,343,8,Yearly,Debit Card,No,2,No
+11987,44,Female,East,67,442,60,7,Monthly,Debit Card,No,3,No
+11988,25,Male,North,62,952,435,1,Monthly,Debit Card,Yes,5,No
+11989,63,Female,North,1,711,478,6,Monthly,Debit Card,No,3,No
+11990,42,Male,East,12,1048,363,6,Yearly,UPI,Yes,5,No
+11991,34,Female,North,4,754,142,0,Monthly,Credit Card,No,1,No
+11992,46,Female,South,42,1318,106,0,Monthly,Credit Card,No,3,No
+11993,25,Female,North,13,425,338,3,Yearly,UPI,No,2,No
+11994,32,Male,East,4,1741,181,4,Yearly,UPI,No,2,Yes
+11995,44,Male,East,69,413,173,3,Yearly,Debit Card,Yes,4,Yes
+11996,63,Female,South,19,917,343,6,Yearly,UPI,No,3,No
+11997,67,Female,West,2,266,290,2,Monthly,Credit Card,Yes,4,No
+11998,69,Female,East,12,595,265,6,Yearly,UPI,No,5,No
+11999,24,Male,South,6,811,379,7,Monthly,UPI,No,0,No
+12000,20,Male,North,8,1235,227,5,Yearly,Debit Card,No,2,Yes
